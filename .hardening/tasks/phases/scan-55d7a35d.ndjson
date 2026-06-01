@@ -1,0 +1,2 @@
+{"phase":"loading","timestamp":"2026-05-27T22:40:27.917Z","progress":100,"detail":"Source code loaded"}
+{"phase":"code-scan","timestamp":"2026-05-27T22:40:27.917Z","progress":10,"detail":"Running semgrep analysis"}

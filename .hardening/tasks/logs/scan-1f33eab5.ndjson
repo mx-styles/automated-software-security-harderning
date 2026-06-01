@@ -1,0 +1,137 @@
+{"time":"00:20:05","text":"Running Code Pattern Scan...","type":"section"}
+{"time":"00:20:33","text":"│ Scan Status │","type":"normal"}
+{"time":"00:20:33","text":"┌─────────────┐","type":"normal"}
+{"time":"00:20:33","text":"└─────────────┘","type":"normal"}
+{"time":"00:20:33","text":"  Scanning 121 files tracked by git with 1059 Code rules:","type":"normal"}
+{"time":"00:20:33","text":"  Language      Rules   Files          Origin      Rules                                                                ","type":"normal"}
+{"time":"00:20:33","text":" ─────────────────────────────        ───────────────────                                                               ","type":"normal"}
+{"time":"00:20:33","text":"  <multilang>      60     121          Community    1059                                                                ","type":"normal"}
+{"time":"00:20:33","text":"  ts              163      47                                                                                           ","type":"normal"}
+{"time":"00:20:33","text":"  json              4      42                                                                                           ","type":"normal"}
+{"time":"00:20:33","text":"  html              1       8                                                                                           ","type":"normal"}
+{"time":"00:20:33","text":"  js              153       2                                                                                           ","type":"normal"}
+{"time":"00:21:16","text":"│ Scan Summary │","type":"normal"}
+{"time":"00:21:16","text":"┌──────────────┐","type":"normal"}
+{"time":"00:21:16","text":"└──────────────┘","type":"normal"}
+{"time":"00:21:16","text":"✅ Scan completed successfully.","type":"normal"}
+{"time":"00:21:16","text":" • Targets scanned: 121","type":"normal"}
+{"time":"00:21:16","text":" • Findings: 7 (7 blocking)","type":"normal"}
+{"time":"00:21:16","text":" • Rules run: 227","type":"normal"}
+{"time":"00:21:16","text":" • Parsed lines: ~99.9%","type":"normal"}
+{"time":"00:21:16","text":" • For a detailed list of skipped files and lines, run semgrep with the --verbose flag","type":"normal"}
+{"time":"00:21:16","text":" • Scan skipped: ","type":"normal"}
+{"time":"00:21:16","text":" • Scan was limited to files tracked by git","type":"normal"}
+{"time":"00:21:16","text":"   ◦ Files larger than  files 1.0 MB: 1","type":"normal"}
+{"time":"00:21:16","text":"Ran 227 rules on 121 files: 7 findings.","type":"normal"}
+{"time":"00:21:16","text":"A new version of Semgrep is available. See https://semgrep.dev/docs/upgrading","type":"normal"}
+{"time":"00:21:18","text":"Code Pattern Scan complete with 7 findings.","type":"section"}
+{"time":"00:21:18","text":"Running OWASP Dependency-Check...","type":"section"}
+{"time":"00:24:17","text":"[INFO] Lock file found `C:\\tools\\dependency-check\\data\\odc.update.lock`","type":"info"}
+{"time":"00:24:17","text":"[INFO] Existing update in progress; waiting for update to complete","type":"info"}
+{"time":"00:24:44","text":"Dependency-Check is an open source tool performing a best effort analysis of 3rd party dependencies; false positives and false negatives may exist in the analysis performed by the tool. Use of the tool and the reporting provided constitutes acceptance for use in an AS IS condition, and there are NO warranties, implied or otherwise, with regard to the analysis or its use. Any use of the tool and the reporting provided is at the user's risk. In no event shall the copyright holder or OWASP be held liable for any damages whatsoever arising out of or in connection with the use of this tool, the analysis performed, or the resulting report.","type":"normal"}
+{"time":"00:24:44","text":"[INFO] ","type":"info"}
+{"time":"00:24:44","text":"   About ODC: https://dependency-check.github.io/DependencyCheck/general/internals.html","type":"normal"}
+{"time":"00:24:44","text":"[INFO] Analysis Started","type":"info"}
+{"time":"00:24:44","text":"   False Positives: https://dependency-check.github.io/DependencyCheck/general/suppression.html","type":"normal"}
+{"time":"00:24:44","text":"[INFO] Finished File Name Analyzer (0 seconds)","type":"info"}
+{"time":"00:24:44","text":"[ERROR] ----------------------------------------------------","type":"error"}
+{"time":"00:24:44","text":"[ERROR] The dotnet 8.0 core runtime or SDK is required to analyze assemblies","type":"error"}
+{"time":"00:24:44","text":"[ERROR] ----------------------------------------------------","type":"error"}
+{"time":"00:24:44","text":"[WARN] No lock file exists - this will result in false negatives; please run `npm install --package-lock`","type":"warning"}
+{"time":"00:24:44","text":"[WARN] Analyzing `C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\.next\\build\\package.json` - however, the node_modules directory does not exist. Please run `npm install` prior to running dependency-check","type":"warning"}
+{"time":"00:24:44","text":"[WARN] No lock file exists - this will result in false negatives; please run `npm install --package-lock`","type":"warning"}
+{"time":"00:24:44","text":"[ERROR] .NET Assembly Analyzer could not be initialized and at least one 'exe' or 'dll' was scanned. The 'dotnet' executable could not be found on the path; either disable the Assembly Analyzer or add the path to dotnet core in the configuration.","type":"error"}
+{"time":"00:24:44","text":"[WARN] No lock file exists - this will result in false negatives; please run `npm install --package-lock`","type":"warning"}
+{"time":"00:24:45","text":"[WARN] Analyzing `C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\.next\\dev\\package.json` - however, the node_modules directory does not exist. Please run `npm install` prior to running dependency-check","type":"warning"}
+{"time":"00:24:45","text":"[WARN] Analyzing `C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\.next\\package.json` - however, the node_modules directory does not exist. Please run `npm install` prior to running dependency-check","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-darwin-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-darwin-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-libvips-darwin-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-libvips-darwin-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-libvips-linux-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-libvips-linux-arm seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-libvips-linux-ppc64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-libvips-linux-riscv64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-libvips-linux-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-libvips-linux-s390x seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-libvips-linuxmusl-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-linux-arm seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-libvips-linuxmusl-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-linux-ppc64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-linux-s390x seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-linux-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-linux-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-linux-riscv64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-linuxmusl-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-linuxmusl-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-wasm32 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-win32-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @img/sharp-win32-ia32 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @next/swc-darwin-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @next/swc-linux-arm64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @next/swc-darwin-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @next/swc-linux-arm64-musl seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @next/swc-linux-x64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @next/swc-linux-x64-musl seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @next/swc-win32-arm64-msvc seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-darwin-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-freebsd-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-darwin-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-linux-arm-gnueabihf seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-android-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-linux-arm64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-linux-x64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-wasm32-wasi seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-linux-arm64-musl seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-linux-x64-musl seems optional and not installed","type":"warning"}
+{"time":"00:24:48","text":"[WARN] dependency skipped: node module @tailwindcss/oxide-win32-arm64-msvc seems optional and not installed","type":"warning"}
+{"time":"00:24:51","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-android-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:51","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-android-arm-eabi seems optional and not installed","type":"warning"}
+{"time":"00:24:51","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-darwin-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:51","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-darwin-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:51","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-arm-gnueabihf seems optional and not installed","type":"warning"}
+{"time":"00:24:51","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-arm-musleabihf seems optional and not installed","type":"warning"}
+{"time":"00:24:51","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-freebsd-x64 seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-arm64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-arm64-musl seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-loong64-musl seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-riscv64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-loong64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-s390x-gnu seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-riscv64-musl seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-x64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-ppc64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-linux-x64-musl seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-openharmony-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-wasm32-wasi seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-win32-arm64-msvc seems optional and not installed","type":"warning"}
+{"time":"00:24:52","text":"[WARN] dependency skipped: node module @unrs/resolver-binding-win32-ia32-msvc seems optional and not installed","type":"warning"}
+{"time":"00:25:00","text":"[WARN] dependency skipped: node module lightningcss-darwin-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:25:00","text":"[WARN] dependency skipped: node module lightningcss-android-arm64 seems optional and not installed","type":"warning"}
+{"time":"00:25:00","text":"[WARN] dependency skipped: node module lightningcss-darwin-x64 seems optional and not installed","type":"warning"}
+{"time":"00:25:00","text":"[WARN] dependency skipped: node module lightningcss-linux-arm-gnueabihf seems optional and not installed","type":"warning"}
+{"time":"00:25:00","text":"[WARN] dependency skipped: node module lightningcss-linux-arm64-musl seems optional and not installed","type":"warning"}
+{"time":"00:25:00","text":"[WARN] dependency skipped: node module lightningcss-freebsd-x64 seems optional and not installed","type":"warning"}
+{"time":"00:25:00","text":"[WARN] dependency skipped: node module lightningcss-linux-arm64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:25:00","text":"[WARN] dependency skipped: node module lightningcss-linux-x64-musl seems optional and not installed","type":"warning"}
+{"time":"00:25:00","text":"[WARN] dependency skipped: node module lightningcss-win32-arm64-msvc seems optional and not installed","type":"warning"}
+{"time":"00:25:00","text":"[WARN] dependency skipped: node module lightningcss-linux-x64-gnu seems optional and not installed","type":"warning"}
+{"time":"00:25:07","text":"[INFO] Finished Node Package Analyzer (22 seconds)","type":"info"}
+{"time":"00:25:07","text":"[INFO] Finished Dependency Merging Analyzer (0 seconds)","type":"info"}
+{"time":"00:25:08","text":"[INFO] Finished Hint Analyzer (1 seconds)","type":"info"}
+{"time":"00:25:22","text":"[INFO] Created CPE Index (13 seconds)","type":"info"}
+{"time":"00:25:30","text":"[INFO] Finished CPE Analyzer (21 seconds)","type":"info"}
+{"time":"00:25:30","text":"[INFO] Finished False Positive Analyzer (0 seconds)","type":"info"}
+{"time":"00:25:31","text":"[INFO] Finished NVD CVE Analyzer (0 seconds)","type":"info"}
+{"time":"00:25:32","text":"[INFO] Finished Node Audit Analyzer (0 seconds)","type":"info"}
+{"time":"00:25:32","text":"[WARN] The Yarn Audit Analyzer has been disabled after failing to find yarn. Yarn executable was not found or received a non-zero exit value: Unable to determine yarn version.","type":"warning"}
+{"time":"00:25:32","text":"[ERROR] Exception occurred initializing Yarn Audit Analyzer.","type":"error"}
+{"time":"00:25:32","text":"[WARN] Sonatype OSS Index Analyzer disabled due to missing credentials. Authentication with token is now required, and OSS Index is migrating to Sonatype Guide. See https://dependency-check.github.io/DependencyCheck/analyzers/oss-index-analyzer.html for more information on authentication with Sonatype Guide OSS Index.","type":"warning"}
+{"time":"00:25:32","text":"[INFO] Finished Vulnerability Suppression Analyzer (0 seconds)","type":"info"}
+{"time":"00:25:32","text":"[INFO] Finished Known Exploited Vulnerability Analyzer (0 seconds)","type":"info"}
+{"time":"00:25:33","text":"[INFO] Finished Dependency Bundling Analyzer (0 seconds)","type":"info"}
+{"time":"00:25:33","text":"[INFO] Finished Unused Suppression Rule Analyzer (0 seconds)","type":"info"}
+{"time":"00:25:33","text":"[INFO] Analysis Complete (48 seconds)","type":"info"}
+{"time":"00:25:33","text":"[INFO] Writing JSON report to: C:\\Users\\CHITUKU\\AppData\\Local\\Temp\\dependency-check-pAXihz\\dependency-check-report.json","type":"info"}
+{"time":"00:25:37","text":"[ERROR] Unable to determine yarn executable to use.","type":"error"}
+{"time":"00:25:38","text":"Dependency-Check complete with 19 findings.","type":"section"}

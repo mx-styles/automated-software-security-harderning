@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a0e1a"/><stop offset="100%" stop-color="#141a2e"/></linearGradient>
+<linearGradient id="ct" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a1a3a"/><stop offset="100%" stop-color="#1a2d5a"/></linearGradient>
+<linearGradient id="en" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#162240"/><stop offset="100%" stop-color="#1a2d4a"/></linearGradient>
+<rect width="900" height="620" fill="url(#bg)"/>
+<text x="450" y="30" font-size="17" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">CONTEXT DIAGRAM (DFD Level 0)</text>
+<text x="450" y="48" font-size="11" fill="#a0b0c0" text-anchor="middle" font-family="monospace" font-weight="normal">External entities and primary data flows into and out of the system</text>
+<rect x="320" y="245" width="260" height="130" rx="12" ry="12" fill="url(#ct)" stroke="#00d4ff" stroke-width="2.5" opacity="1.0"/>
+<text x="450" y="292" font-size="15" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">Automated Software</text>
+<text x="450" y="315" font-size="15" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">Security Hardening</text>
+<text x="450" y="338" font-size="15" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">System</text>
+<rect x="370" y="48" width="160" height="55" rx="8" ry="8" fill="url(#en)" stroke="#00d4ff" stroke-width="2" opacity="1.0"/>
+<text x="450" y="72" font-size="12" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">End User</text>
+<text x="450" y="90" font-size="10" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="normal">(Web Browser)</text>
+<line x1="450" y1="92" x2="450" y2="185" stroke="#00d4ff" stroke-width="1.5"/>
+<polygon points="450,185 446.10581657691347,175.78939005997114 453.89418342308653,175.78939005997114" fill="#00d4ff" stroke="none"/>
+<line x1="450" y1="165" x2="450" y2="92" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="450,92 453.89418342308653,101.21060994002885 446.10581657691347,101.21060994002885" fill="#00d4ff" stroke="none"/>
+<text x="510" y="150" font-size="8" fill="#607080" text-anchor="middle" font-family="monospace" font-weight="normal">HTTP requests</text>
+<text x="510" y="162" font-size="8" fill="#607080" text-anchor="middle" font-family="monospace" font-weight="normal">JSON responses</text>
+<rect x="730" y="208" width="160" height="55" rx="8" ry="8" fill="url(#en)" stroke="#ffd700" stroke-width="2" opacity="1.0"/>
+<text x="810" y="232" font-size="12" fill="#ffd700" text-anchor="middle" font-family="monospace" font-weight="bold">AI Provider</text>
+<text x="810" y="250" font-size="10" fill="#ffd700" text-anchor="middle" font-family="monospace" font-weight="normal">(OpenAI / Anthropic)</text>
+<line x1="580" y1="245" x2="730" y2="245" stroke="#ffd700" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="730,245 720.7893900599712,248.8941834230865 720.7893900599712,241.1058165769135" fill="#ffd700" stroke="none"/>
+<line x1="730" y1="230" x2="580" y2="230" stroke="#ffd700" stroke-width="1.5"/>
+<polygon points="580,230 589.2106099400288,226.1058165769135 589.2106099400288,233.8941834230865" fill="#ffd700" stroke="none"/>
+<text x="770" y="210" font-size="8" fill="#908060" text-anchor="middle" font-family="monospace" font-weight="normal">Patch prompts</text>
+<rect x="40" y="208" width="160" height="55" rx="8" ry="8" fill="url(#en)" stroke="#f472b6" stroke-width="2" opacity="1.0"/>
+<text x="120" y="232" font-size="12" fill="#f472b6" text-anchor="middle" font-family="monospace" font-weight="bold">File System</text>
+<text x="120" y="250" font-size="10" fill="#f472b6" text-anchor="middle" font-family="monospace" font-weight="normal">(Target Codebase)</text>
+<line x1="320" y1="245" x2="40" y2="245" stroke="#f472b6" stroke-width="1.5"/>
+<polygon points="40,245 49.21060994002885,241.1058165769135 49.21060994002885,248.8941834230865" fill="#f472b6" stroke="none"/>
+<line x1="40" y1="230" x2="320" y2="230" stroke="#f472b6" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="320,230 310.78939005997114,233.8941834230865 310.78939005997114,226.1058165769135" fill="#f472b6" stroke="none"/>
+<text x="100" y="210" font-size="8" fill="#906080" text-anchor="middle" font-family="monospace" font-weight="normal">Source read</text>
+<rect x="240" y="428" width="160" height="55" rx="8" ry="8" fill="url(#en)" stroke="#00ff88" stroke-width="2" opacity="1.0"/>
+<text x="320" y="452" font-size="12" fill="#00ff88" text-anchor="middle" font-family="monospace" font-weight="bold">Semgrep CLI</text>
+<text x="320" y="470" font-size="10" fill="#00ff88" text-anchor="middle" font-family="monospace" font-weight="normal">(Static Analysis)</text>
+<line x1="320" y1="428" x2="320" y2="375" stroke="#00ff88" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="320,375 323.89418342308653,384.21060994002886 316.10581657691347,384.21060994002886" fill="#00ff88" stroke="none"/>
+<line x1="320" y1="375" x2="320" y2="428" stroke="#00ff88" stroke-width="1.5"/>
+<polygon points="320,428 316.10581657691347,418.78939005997114 323.89418342308653,418.78939005997114" fill="#00ff88" stroke="none"/>
+<text x="380" y="400" font-size="8" fill="#608060" text-anchor="middle" font-family="monospace" font-weight="normal">JSON findings</text>
+<rect x="500" y="428" width="160" height="55" rx="8" ry="8" fill="url(#en)" stroke="#ff6b6b" stroke-width="2" opacity="1.0"/>
+<text x="580" y="452" font-size="12" fill="#ff6b6b" text-anchor="middle" font-family="monospace" font-weight="bold">OWASP Dep-Check</text>
+<text x="580" y="470" font-size="10" fill="#ff6b6b" text-anchor="middle" font-family="monospace" font-weight="normal">(Dependency Audit)</text>
+<line x1="580" y1="428" x2="580" y2="375" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="580,375 583.8941834230865,384.21060994002886 576.1058165769135,384.21060994002886" fill="#ff6b6b" stroke="none"/>
+<line x1="580" y1="375" x2="580" y2="428" stroke="#ff6b6b" stroke-width="1.5"/>
+<polygon points="580,428 576.1058165769135,418.78939005997114 583.8941834230865,418.78939005997114" fill="#ff6b6b" stroke="none"/>
+<text x="640" y="400" font-size="8" fill="#806060" text-anchor="middle" font-family="monospace" font-weight="normal">Vuln report</text>
+</defs>
+</svg>

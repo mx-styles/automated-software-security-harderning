@@ -1,0 +1,1102 @@
+{
+  "targetPath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening",
+  "semgrep": {
+    "command": "semgrep",
+    "exitCode": 0,
+    "issues": [
+      {
+        "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard-raw.html:13",
+        "source": "semgrep",
+        "severity": "medium",
+        "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "description": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "filePath": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard-raw.html",
+        "line": 13,
+        "endLine": 13,
+        "cwe": [
+          "CWE-353: Missing Support for Integrity Check"
+        ],
+        "references": [
+          "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+        ]
+      },
+      {
+        "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard.html:13",
+        "source": "semgrep",
+        "severity": "medium",
+        "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "description": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "filePath": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard.html",
+        "line": 13,
+        "endLine": 13,
+        "cwe": [
+          "CWE-353: Missing Support for Integrity Check"
+        ],
+        "references": [
+          "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+        ]
+      },
+      {
+        "id": "javascript.lang.security.audit.spawn-shell-true.spawn-shell-true:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/lib/scan.ts:155",
+        "source": "semgrep",
+        "severity": "high",
+        "title": "Found '$SPAWN' with '{shell: true}'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use '{shell: false}' instead.",
+        "description": "Found '$SPAWN' with '{shell: true}'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use '{shell: false}' instead.",
+        "filePath": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/lib/scan.ts",
+        "line": 155,
+        "endLine": 162,
+        "cwe": [
+          "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+        ],
+        "references": [
+          "https://owasp.org/Top10/A03_2021-Injection"
+        ]
+      },
+      {
+        "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-config-raw.html:5",
+        "source": "semgrep",
+        "severity": "medium",
+        "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "description": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "filePath": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-config-raw.html",
+        "line": 5,
+        "endLine": 5,
+        "cwe": [
+          "CWE-353: Missing Support for Integrity Check"
+        ],
+        "references": [
+          "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+        ]
+      },
+      {
+        "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-pipeline-raw.html:5",
+        "source": "semgrep",
+        "severity": "medium",
+        "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "description": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "filePath": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-pipeline-raw.html",
+        "line": 5,
+        "endLine": 5,
+        "cwe": [
+          "CWE-353: Missing Support for Integrity Check"
+        ],
+        "references": [
+          "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+        ]
+      },
+      {
+        "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-results-raw.html:5",
+        "source": "semgrep",
+        "severity": "medium",
+        "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "description": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "filePath": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-results-raw.html",
+        "line": 5,
+        "endLine": 5,
+        "cwe": [
+          "CWE-353: Missing Support for Integrity Check"
+        ],
+        "references": [
+          "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+        ]
+      },
+      {
+        "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/stitch-patch-review-raw.html:14",
+        "source": "semgrep",
+        "severity": "medium",
+        "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "description": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "filePath": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/stitch-patch-review-raw.html",
+        "line": 14,
+        "endLine": 14,
+        "cwe": [
+          "CWE-353: Missing Support for Integrity Check"
+        ],
+        "references": [
+          "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+        ]
+      }
+    ],
+    "stderr": "               \n               \n┌─────────────┐\n│ Scan Status │\n└─────────────┘\n  Scanning 91 files tracked by git with 1059 Code rules:\n                                                                                                                        \n  Language      Rules   Files          Origin      Rules                                                                \n ─────────────────────────────        ───────────────────                                                               \n  <multilang>      60      91          Community    1059                                                                \n  ts              163      45                                                                                           \n  json              4      18                                                                                           \n  html              1       8                                                                                           \n  js              153       2                                                                                           \n                                                                                                                        \n                \n                \n┌──────────────┐\n│ Scan Summary │\n└──────────────┘\n✅ Scan completed successfully.\n • Findings: 7 (7 blocking)\n • Rules run: 227\n • Targets scanned: 91\n • Parsed lines: ~99.9%\n • Scan skipped: \n   ◦ Files larger than  files 1.0 MB: 1\n • Scan was limited to files tracked by git\n • For a detailed list of skipped files and lines, run semgrep with the --verbose flag\nRan 227 rules on 91 files: 7 findings.\n\nA new version of Semgrep is available. See https://semgrep.dev/docs/upgrading\n"
+  },
+  "dependencyCheck": {
+    "command": "dependency-check.bat",
+    "exitCode": 14,
+    "issues": [
+      {
+        "id": "CVE-2019-17534:libvips-42.dll:0",
+        "source": "dependency-check",
+        "severity": "high",
+        "title": "CVE-2019-17534",
+        "description": "Dependency: libvips-42.dll\n\nvips_foreign_load_gif_scan_image in foreign/gifload.c in libvips before 8.8.2 tries to access a color map before a DGifGetImageDesc call, leading to a use-after-free.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-416"
+        ],
+        "references": [
+          {
+            "source": "cve@mitre.org",
+            "url": "https://github.com/libvips/libvips/commit/ce684dd008532ea0bf9d4a1d89bacb35f4a83f4d",
+            "name": "PATCH"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://github.com/libvips/libvips/compare/v8.8.1...v8.8.2",
+            "name": "PATCH"
+          },
+          {
+            "source": "cve@mitre.org",
+            "url": "https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=16796",
+            "name": "EXPLOIT,ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=16796",
+            "name": "EXPLOIT,ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "cve@mitre.org",
+            "url": "https://github.com/libvips/libvips/compare/v8.8.1...v8.8.2",
+            "name": "PATCH"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://github.com/libvips/libvips/commit/ce684dd008532ea0bf9d4a1d89bacb35f4a83f4d",
+            "name": "PATCH"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2025-29769:libvips-42.dll:1",
+        "source": "dependency-check",
+        "severity": "high",
+        "title": "CVE-2025-29769",
+        "description": "Dependency: libvips-42.dll\n\nlibvips is a demand-driven, horizontally threaded image processing library.  The heifsave operation could incorrectly determine the presence of an alpha channel in an input when it was not possible to determine the colour interpretation, known internally within libvips as \"multiband\". There aren't many ways to create a \"multiband\" input, but it is possible with a well-crafted TIFF image. If a \"multiband\" TIFF input image had 4 channels and HEIF-based output was requested, this led to libvips creating a 3 channel HEIF image without an alpha channel but then attempting to write 4 channels of data. This caused a heap buffer overflow, which could crash the process. This vulnerability is fixed in 8.16.1.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-122"
+        ],
+        "references": [
+          {
+            "source": "security-advisories@github.com",
+            "url": "https://github.com/libvips/libvips/security/advisories/GHSA-f8r8-43hh-rghm",
+            "name": "PATCH,VENDOR_ADVISORY"
+          },
+          {
+            "source": "security-advisories@github.com",
+            "url": "https://github.com/libvips/libvips/commit/9ab6784f693de50b00fa535b9efbbe9d2cbf71f2",
+            "name": "PATCH"
+          },
+          {
+            "source": "security-advisories@github.com",
+            "url": "https://issues.oss-fuzz.com/issues/396460413",
+            "name": "EXPLOIT,ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://lists.debian.org/debian-lts-announce/2025/04/msg00044.html",
+            "name": "MAILING_LIST,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "security-advisories@github.com",
+            "url": "https://github.com/libvips/libvips/pull/4394",
+            "name": "ISSUE_TRACKING"
+          },
+          {
+            "source": "security-advisories@github.com",
+            "url": "https://github.com/libvips/libvips/pull/4392",
+            "name": "ISSUE_TRACKING"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2018-7998:libvips-42.dll:2",
+        "source": "dependency-check",
+        "severity": "high",
+        "title": "CVE-2018-7998",
+        "description": "Dependency: libvips-42.dll\n\nIn libvips before 8.6.3, a NULL function pointer dereference vulnerability was found in the vips_region_generate function in region.c, which allows remote attackers to cause a denial of service or possibly have unspecified other impact via a crafted image file. This occurs because of a race condition involving a failed delayed load and other worker threads.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-362",
+          "CWE-476"
+        ],
+        "references": [
+          {
+            "source": "cve@mitre.org",
+            "url": "https://github.com/jcupitt/libvips/commit/20d840e6da15c1574b3ed998bc92f91d1e36c2a5",
+            "name": "PATCH"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://github.com/jcupitt/libvips/commit/20d840e6da15c1574b3ed998bc92f91d1e36c2a5",
+            "name": "PATCH"
+          },
+          {
+            "source": "cve@mitre.org",
+            "url": "https://lists.debian.org/debian-lts-announce/2018/03/msg00009.html",
+            "name": "THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://lists.debian.org/debian-lts-announce/2018/03/msg00009.html",
+            "name": "THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://github.com/jcupitt/libvips/issues/893",
+            "name": "EXPLOIT,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "cve@mitre.org",
+            "url": "https://github.com/jcupitt/libvips/issues/893",
+            "name": "EXPLOIT,THIRD_PARTY_ADVISORY"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2021-27847:libvips-42.dll:3",
+        "source": "dependency-check",
+        "severity": "medium",
+        "title": "CVE-2021-27847",
+        "description": "Dependency: libvips-42.dll\n\nDivision-By-Zero vulnerability in Libvips 8.10.5 in the function vips_eye_point, eye.c#L83, and function vips_mask_point, mask.c#L85.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-369"
+        ],
+        "references": [
+          {
+            "source": "cve@mitre.org",
+            "url": "https://github.com/libvips/libvips/issues/1236",
+            "name": "EXPLOIT,ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://github.com/libvips/libvips/issues/1236",
+            "name": "EXPLOIT,ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2019-6976:libvips-42.dll:4",
+        "source": "dependency-check",
+        "severity": "medium",
+        "title": "CVE-2019-6976",
+        "description": "Dependency: libvips-42.dll\n\nlibvips before 8.7.4 generates output images from uninitialized memory locations when processing corrupted input image data because iofuncs/memory.c does not zero out allocated memory. This can result in leaking raw process memory contents through the output image.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-908"
+        ],
+        "references": [
+          {
+            "source": "cve@mitre.org",
+            "url": "https://blog.silentsignal.eu/2019/04/18/drop-by-drop-bleeding-through-libvips/",
+            "name": "TECHNICAL_DESCRIPTION,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "cve@mitre.org",
+            "url": "https://github.com/libvips/libvips/commit/00622428bda8d7521db8d74260b519fa41d69d0a",
+            "name": "PATCH,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "cve@mitre.org",
+            "url": "https://github.com/libvips/libvips/releases/tag/v8.7.4",
+            "name": "THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://github.com/libvips/libvips/releases/tag/v8.7.4",
+            "name": "THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://blog.silentsignal.eu/2019/04/18/drop-by-drop-bleeding-through-libvips/",
+            "name": "TECHNICAL_DESCRIPTION,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://github.com/libvips/libvips/commit/00622428bda8d7521db8d74260b519fa41d69d0a",
+            "name": "PATCH,THIRD_PARTY_ADVISORY"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2020-20739:libvips-42.dll:5",
+        "source": "dependency-check",
+        "severity": "medium",
+        "title": "CVE-2020-20739",
+        "description": "Dependency: libvips-42.dll\n\nim_vips2dz in /libvips/libvips/deprecated/im_vips2dz.c in libvips before 8.8.2 has an uninitialized variable which may cause the leakage of remote server path or stack address.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-909"
+        ],
+        "references": [
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://lists.debian.org/debian-lts-announce/2020/11/msg00049.html",
+            "name": "MAILING_LIST,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "cve@mitre.org",
+            "url": "https://github.com/libvips/libvips/issues/1419",
+            "name": "EXPLOIT,ISSUE_TRACKING"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://github.com/libvips/libvips/issues/1419",
+            "name": "EXPLOIT,ISSUE_TRACKING"
+          },
+          {
+            "source": "cve@mitre.org",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZULVPQQ4QDFSQCXFYBUXEM7UXJAOKLSP/",
+            "name": "MAILING_LIST,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "cve@mitre.org",
+            "url": "https://github.com/libvips/libvips/commit/2ab5aa7bf515135c2b02d42e9a72e4c98e17031a",
+            "name": "PATCH"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://github.com/libvips/libvips/commit/2ab5aa7bf515135c2b02d42e9a72e4c98e17031a",
+            "name": "PATCH"
+          },
+          {
+            "source": "cve@mitre.org",
+            "url": "https://lists.debian.org/debian-lts-announce/2020/11/msg00049.html",
+            "name": "MAILING_LIST,THIRD_PARTY_ADVISORY"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZULVPQQ4QDFSQCXFYBUXEM7UXJAOKLSP/",
+            "name": "MAILING_LIST,THIRD_PARTY_ADVISORY"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2025-59933:libvips-42.dll:6",
+        "source": "dependency-check",
+        "severity": "medium",
+        "title": "CVE-2025-59933",
+        "description": "Dependency: libvips-42.dll\n\nlibvips is a demand-driven, horizontally threaded image processing library. For versions 8.17.1 and below, when libvips is compiled with support for PDF input via poppler, the pdfload operation is affected by a buffer read overflow when parsing the header of a crafted PDF with a page that defines a width but not a height. Those using libvips compiled without support for PDF input are unaffected as well as thosewith support for PDF input via PDFium. This issue is fixed in version 8.17.2. A workaround for those affected is to block the VipsForeignLoadPdf operation via vips_operation_block_set, which is available in most language bindings, or to set VIPS_BLOCK_UNTRUSTED environment variable at runtime, which will block all untrusted loaders including PDF input via poppler.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-126"
+        ],
+        "references": [
+          {
+            "source": "security-advisories@github.com",
+            "url": "https://github.com/libvips/libvips/security/advisories/GHSA-q8px-4w5q-c2r4",
+            "name": "MITIGATION,PATCH,VENDOR_ADVISORY"
+          },
+          {
+            "source": "security-advisories@github.com",
+            "url": "https://github.com/libvips/libvips/commit/a58bfae9223a5466cc81ba9fe6dfb08233cf17d1",
+            "name": "PATCH"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://www.vicarius.io/vsociety/posts/cve-2025-59933-mitigate-libvips-vulnerability"
+          },
+          {
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "url": "https://www.vicarius.io/vsociety/posts/cve-2025-59933-detect-libvips-vulnerability"
+          },
+          {
+            "source": "security-advisories@github.com",
+            "url": "https://github.com/libvips/libvips/releases/tag/v8.17.2",
+            "name": "RELEASE_NOTES"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-3145:libvips-42.dll:7",
+        "source": "dependency-check",
+        "severity": "medium",
+        "title": "CVE-2026-3145",
+        "description": "Dependency: libvips-42.dll\n\nA flaw has been found in libvips up to 8.18.0. The affected element is the function vips_foreign_load_matrix_file_is_a/vips_foreign_load_matrix_header of the file libvips/foreign/matrixload.c. Executing a manipulation can lead to memory corruption. The attack needs to be launched locally. This patch is called d4ce337c76bff1b278d7085c3c4f4725e3aa6ece. A patch should be applied to remediate this issue.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-119"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4876",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.347651",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/d4ce337c76bff1b278d7085c3c4f4725e3aa6ece",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.758690",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.347651",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/pull/4888",
+            "name": "ISSUE_TRACKING,PATCH"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-3146:libvips-42.dll:8",
+        "source": "dependency-check",
+        "severity": "medium",
+        "title": "CVE-2026-3146",
+        "description": "Dependency: libvips-42.dll\n\nA vulnerability has been found in libvips up to 8.18.0. The impacted element is the function vips_foreign_load_matrix_header of the file libvips/foreign/matrixload.c. The manipulation leads to null pointer dereference. The attack needs to be performed locally. The identifier of the patch is d4ce337c76bff1b278d7085c3c4f4725e3aa6ece. To fix this issue, it is recommended to deploy a patch.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-404",
+          "CWE-476"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.347652",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4875",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/d4ce337c76bff1b278d7085c3c4f4725e3aa6ece",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.758691",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+            "url": "https://github.com/libvips/libvips/issues/4875",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.347652",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/pull/4888",
+            "name": "ISSUE_TRACKING,PATCH"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-3147:libvips-42.dll:9",
+        "source": "dependency-check",
+        "severity": "low",
+        "title": "CVE-2026-3147",
+        "description": "Dependency: libvips-42.dll\n\nA vulnerability was found in libvips up to 8.18.0. This affects the function vips_foreign_load_csv_build of the file libvips/foreign/csvload.c. The manipulation results in heap-based buffer overflow. The attack requires a local approach. The exploit has been made public and could be used. The patch is identified as b3ab458a25e0e261cbd1788474bbc763f7435780. It is advisable to implement a patch to correct this issue.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-119",
+          "CWE-122"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4874",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.347653",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4874#issue-3943617697",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.758692",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/pull/4894",
+            "name": "ISSUE_TRACKING"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/b3ab458a25e0e261cbd1788474bbc763f7435780",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.347653",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-3281:libvips-42.dll:10",
+        "source": "dependency-check",
+        "severity": "low",
+        "title": "CVE-2026-3281",
+        "description": "Dependency: libvips-42.dll\n\nA vulnerability was detected in libvips 8.19.0. This affects the function vips_bandrank_build of the file libvips/conversion/bandrank.c. Performing a manipulation of the argument index results in heap-based buffer overflow. The attack must be initiated from a local position. The exploit is now public and may be used. The patch is named fd28c5463697712cb0ab116a2c55e4f4d92c4088. It is suggested to install a patch to address this issue.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-119",
+          "CWE-122"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.348010",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/fd28c5463697712cb0ab116a2c55e4f4d92c4088",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/pull/4895",
+            "name": "ISSUE_TRACKING,PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.758861",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4878#issue-3944209102",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4878",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.348010",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-3282:libvips-42.dll:11",
+        "source": "dependency-check",
+        "severity": "low",
+        "title": "CVE-2026-3282",
+        "description": "Dependency: libvips-42.dll\n\nA flaw has been found in libvips 8.19.0. This vulnerability affects the function vips_unpremultiply_build of the file libvips/conversion/unpremultiply.c. Executing a manipulation of the argument alpha_band can lead to out-of-bounds read. The attack needs to be launched locally. The exploit has been published and may be used. This patch is called 7215ead1e0cd7d3703cc4f5fca06d7d0f4c22b91. A patch should be applied to remediate this issue.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-125",
+          "CWE-119"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/7215ead1e0cd7d3703cc4f5fca06d7d0f4c22b91",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.348011",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4881",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4881#issue-3944216443",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/pull/4886",
+            "name": "ISSUE_TRACKING,PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.758862",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.348011",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-3283:libvips-42.dll:12",
+        "source": "dependency-check",
+        "severity": "low",
+        "title": "CVE-2026-3283",
+        "description": "Dependency: libvips-42.dll\n\nA vulnerability has been found in libvips 8.19.0. This issue affects the function vips_extract_band_build of the file libvips/conversion/extract.c. The manipulation of the argument extract_band leads to out-of-bounds read. The attack needs to be performed locally. The exploit has been disclosed to the public and may be used. The identifier of the patch is 24795bb3d19d84f7b6f5ed86451ad556c8f2fe70. To fix this issue, it is recommended to deploy a patch.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-125",
+          "CWE-119"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4880",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/pull/4887",
+            "name": "ISSUE_TRACKING,PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4880#issue-3944214985",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.348012",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.348012",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/24795bb3d19d84f7b6f5ed86451ad556c8f2fe70",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.758863",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-3284:libvips-42.dll:13",
+        "source": "dependency-check",
+        "severity": "low",
+        "title": "CVE-2026-3284",
+        "description": "Dependency: libvips-42.dll\n\nA vulnerability was found in libvips 8.19.0. Impacted is the function vips_extract_area_build of the file libvips/conversion/extract.c. The manipulation of the argument extract_area results in integer overflow. The attack requires a local approach. The exploit has been made public and could be used. The patch is identified as 24795bb3d19d84f7b6f5ed86451ad556c8f2fe70. It is advisable to implement a patch to correct this issue.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-190",
+          "CWE-189"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/pull/4887",
+            "name": "ISSUE_TRACKING,PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4879#issue-3944211794",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.758864",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/24795bb3d19d84f7b6f5ed86451ad556c8f2fe70",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4879",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.348013",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.348013",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-2913:libvips-42.dll:14",
+        "source": "dependency-check",
+        "severity": "low",
+        "title": "CVE-2026-2913",
+        "description": "Dependency: libvips-42.dll\n\nA vulnerability was determined in libvips up to 8.19.0. The affected element is the function vips_source_read_to_memory of the file libvips/iofuncs/source.c. This manipulation causes heap-based buffer overflow. It is possible to launch the attack on the local host. The attack's complexity is rated as high. The exploitability is described as difficult. The exploit has been publicly disclosed and may be utilized. Patch name: a56feecbe9ed66521d9647ec9fbcd2546eccd7ee. Applying a patch is the recommended action to fix this issue. The confirmation of the bugfix mentions: \"[T]he impact of this is negligible, since this only affects custom seekable sources larger than 4 GiB (and the crash occurs in user code rather than libvips itself).\"",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-42.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-119",
+          "CWE-122"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.347222",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.755224",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4857#issue-3920154326",
+            "name": "EXPLOIT,ISSUE_TRACKING"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4857",
+            "name": "ISSUE_TRACKING"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.347222",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/a56feecbe9ed66521d9647ec9fbcd2546eccd7ee",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4857#issuecomment-3878479322",
+            "name": "EXPLOIT,ISSUE_TRACKING"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-3145:libvips-cpp-8.17.3.dll:0",
+        "source": "dependency-check",
+        "severity": "medium",
+        "title": "CVE-2026-3145",
+        "description": "Dependency: libvips-cpp-8.17.3.dll\n\nA flaw has been found in libvips up to 8.18.0. The affected element is the function vips_foreign_load_matrix_file_is_a/vips_foreign_load_matrix_header of the file libvips/foreign/matrixload.c. Executing a manipulation can lead to memory corruption. The attack needs to be launched locally. This patch is called d4ce337c76bff1b278d7085c3c4f4725e3aa6ece. A patch should be applied to remediate this issue.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-cpp-8.17.3.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-119"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4876",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.347651",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/d4ce337c76bff1b278d7085c3c4f4725e3aa6ece",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.758690",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.347651",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/pull/4888",
+            "name": "ISSUE_TRACKING,PATCH"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-3146:libvips-cpp-8.17.3.dll:1",
+        "source": "dependency-check",
+        "severity": "medium",
+        "title": "CVE-2026-3146",
+        "description": "Dependency: libvips-cpp-8.17.3.dll\n\nA vulnerability has been found in libvips up to 8.18.0. The impacted element is the function vips_foreign_load_matrix_header of the file libvips/foreign/matrixload.c. The manipulation leads to null pointer dereference. The attack needs to be performed locally. The identifier of the patch is d4ce337c76bff1b278d7085c3c4f4725e3aa6ece. To fix this issue, it is recommended to deploy a patch.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-cpp-8.17.3.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-404",
+          "CWE-476"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.347652",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4875",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/d4ce337c76bff1b278d7085c3c4f4725e3aa6ece",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.758691",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+            "url": "https://github.com/libvips/libvips/issues/4875",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.347652",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/pull/4888",
+            "name": "ISSUE_TRACKING,PATCH"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-3147:libvips-cpp-8.17.3.dll:2",
+        "source": "dependency-check",
+        "severity": "low",
+        "title": "CVE-2026-3147",
+        "description": "Dependency: libvips-cpp-8.17.3.dll\n\nA vulnerability was found in libvips up to 8.18.0. This affects the function vips_foreign_load_csv_build of the file libvips/foreign/csvload.c. The manipulation results in heap-based buffer overflow. The attack requires a local approach. The exploit has been made public and could be used. The patch is identified as b3ab458a25e0e261cbd1788474bbc763f7435780. It is advisable to implement a patch to correct this issue.",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-cpp-8.17.3.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-119",
+          "CWE-122"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4874",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.347653",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4874#issue-3943617697",
+            "name": "EXPLOIT,ISSUE_TRACKING,VENDOR_ADVISORY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.758692",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/pull/4894",
+            "name": "ISSUE_TRACKING"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/b3ab458a25e0e261cbd1788474bbc763f7435780",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.347653",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          }
+        ]
+      },
+      {
+        "id": "CVE-2026-2913:libvips-cpp-8.17.3.dll:3",
+        "source": "dependency-check",
+        "severity": "low",
+        "title": "CVE-2026-2913",
+        "description": "Dependency: libvips-cpp-8.17.3.dll\n\nA vulnerability was determined in libvips up to 8.19.0. The affected element is the function vips_source_read_to_memory of the file libvips/iofuncs/source.c. This manipulation causes heap-based buffer overflow. It is possible to launch the attack on the local host. The attack's complexity is rated as high. The exploitability is described as difficult. The exploit has been publicly disclosed and may be utilized. Patch name: a56feecbe9ed66521d9647ec9fbcd2546eccd7ee. Applying a patch is the recommended action to fix this issue. The confirmation of the bugfix mentions: \"[T]he impact of this is negligible, since this only affects custom seekable sources larger than 4 GiB (and the crash occurs in user code rather than libvips itself).\"",
+        "filePath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\node_modules\\@img\\sharp-win32-x64\\lib\\libvips-cpp-8.17.3.dll",
+        "line": null,
+        "endLine": null,
+        "cwe": [
+          "CWE-119",
+          "CWE-122"
+        ],
+        "references": [
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?ctiid.347222",
+            "name": "PERMISSIONS_REQUIRED,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?submit.755224",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4857#issue-3920154326",
+            "name": "EXPLOIT,ISSUE_TRACKING"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/",
+            "name": "PRODUCT"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4857",
+            "name": "ISSUE_TRACKING"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://vuldb.com/?id.347222",
+            "name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/commit/a56feecbe9ed66521d9647ec9fbcd2546eccd7ee",
+            "name": "PATCH"
+          },
+          {
+            "source": "cna@vuldb.com",
+            "url": "https://github.com/libvips/libvips/issues/4857#issuecomment-3878479322",
+            "name": "EXPLOIT,ISSUE_TRACKING"
+          }
+        ]
+      }
+    ],
+    "stderr": "[INFO] Lock file found `C:\\tools\\dependency-check\\data\\odc.update.lock`\r\n[INFO] Existing update in progress; waiting for update to complete\r\n[INFO] \n\nDependency-Check is an open source tool performing a best effort analysis of 3rd party dependencies; false positives and false negatives may exist in the analysis performed by the tool. Use of the tool and the reporting provided constitutes acceptance for use in an AS IS condition, and there are NO warranties, implied or otherwise, with regard to the analysis or its use. Any use of the tool and the reporting provided is at the user's risk. In no event shall the copyright holder or OWASP be held liable for any damages whatsoever arising out of or in connection with the use of this tool, the analysis performed, or the resulting report.\n\n\n   About ODC: https://dependency-check.github.io/DependencyCheck/general/internals.html\n   False Positives: https://dependency-check.github.io/DependencyCheck/general/suppression.html\n\n\r\n[INFO] Analysis Started\r\n[INFO] Finished File Name Analyzer (0 seconds)\r\n[ERROR] ----------------------------------------------------\r\n[ERROR] .NET Assembly Analyzer could not be initialized and at least one 'exe' or 'dll' was scanned. The 'dotnet' executable could not be found on the path; either disable the Assembly Analyzer or add the path to dotnet core in the configuration.\r\n[ERROR] The dotnet 8.0 core runtime or SDK is required to analyze assemblies\r\n[ERROR] ----------------------------------------------------\r\n[WARN] No lock file exists - this will result in false negatives; please run `npm install --package-lock`\r\n[WARN] Analyzing `C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\.next\\package.json` - however, the node_modules directory does not exist. Please run `npm install` prior to running dependency-check\r\n[WARN] No lock file exists - this will result in false negatives; please run `npm install --package-lock`\r\n[WARN] No lock file exists - this will result in false negatives; please run `npm install --package-lock`\r\n[WARN] Analyzing `C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\.next\\build\\package.json` - however, the node_modules directory does not exist. Please run `npm install` prior to running dependency-check\r\n[WARN] Analyzing `C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\.next\\dev\\package.json` - however, the node_modules directory does not exist. Please run `npm install` prior to running dependency-check\r\n[WARN] dependency skipped: node module @img/sharp-darwin-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-darwin-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-libvips-darwin-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-libvips-darwin-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-libvips-linux-arm seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-libvips-linux-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-libvips-linux-ppc64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-libvips-linux-riscv64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-libvips-linux-s390x seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-libvips-linux-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-libvips-linuxmusl-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-libvips-linuxmusl-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-linux-arm seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-linux-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-linux-ppc64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-linux-riscv64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-linux-s390x seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-linux-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-linuxmusl-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-linuxmusl-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-wasm32 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-win32-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @img/sharp-win32-ia32 seems optional and not installed\r\n[WARN] dependency skipped: node module @next/swc-darwin-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @next/swc-darwin-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @next/swc-linux-arm64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module @next/swc-linux-arm64-musl seems optional and not installed\r\n[WARN] dependency skipped: node module @next/swc-linux-x64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module @next/swc-linux-x64-musl seems optional and not installed\r\n[WARN] dependency skipped: node module @next/swc-win32-arm64-msvc seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-android-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-darwin-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-darwin-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-freebsd-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-linux-arm-gnueabihf seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-linux-arm64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-linux-arm64-musl seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-linux-x64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-linux-x64-musl seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-wasm32-wasi seems optional and not installed\r\n[WARN] dependency skipped: node module @tailwindcss/oxide-win32-arm64-msvc seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-android-arm-eabi seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-android-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-darwin-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-darwin-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-freebsd-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-arm-gnueabihf seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-arm-musleabihf seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-arm64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-arm64-musl seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-loong64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-loong64-musl seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-ppc64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-riscv64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-riscv64-musl seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-s390x-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-x64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-linux-x64-musl seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-openharmony-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-wasm32-wasi seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-win32-arm64-msvc seems optional and not installed\r\n[WARN] dependency skipped: node module @unrs/resolver-binding-win32-ia32-msvc seems optional and not installed\r\n[WARN] dependency skipped: node module lightningcss-android-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module lightningcss-darwin-arm64 seems optional and not installed\r\n[WARN] dependency skipped: node module lightningcss-darwin-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module lightningcss-freebsd-x64 seems optional and not installed\r\n[WARN] dependency skipped: node module lightningcss-linux-arm-gnueabihf seems optional and not installed\r\n[WARN] dependency skipped: node module lightningcss-linux-arm64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module lightningcss-linux-arm64-musl seems optional and not installed\r\n[WARN] dependency skipped: node module lightningcss-linux-x64-gnu seems optional and not installed\r\n[WARN] dependency skipped: node module lightningcss-linux-x64-musl seems optional and not installed\r\n[WARN] dependency skipped: node module lightningcss-win32-arm64-msvc seems optional and not installed\r\n[INFO] Finished Node Package Analyzer (11 seconds)\r\n[INFO] Finished Dependency Merging Analyzer (0 seconds)\r\n[INFO] Finished Hint Analyzer (0 seconds)\r\n[INFO] Created CPE Index (11 seconds)\r\n[INFO] Finished CPE Analyzer (20 seconds)\r\n[INFO] Finished False Positive Analyzer (0 seconds)\r\n[INFO] Finished NVD CVE Analyzer (0 seconds)\r\n[INFO] Finished Node Audit Analyzer (0 seconds)\r\n[WARN] The Yarn Audit Analyzer has been disabled after failing to find yarn. Yarn executable was not found or received a non-zero exit value: Unable to determine yarn version.\r\n[ERROR] Exception occurred initializing Yarn Audit Analyzer.\r\n[WARN] Sonatype OSS Index Analyzer disabled due to missing credentials. Authentication with token is now required, and OSS Index is migrating to Sonatype Guide. See https://dependency-check.github.io/DependencyCheck/analyzers/oss-index-analyzer.html for more information on authentication with Sonatype Guide OSS Index.\r\n[INFO] Finished Vulnerability Suppression Analyzer (0 seconds)\r\n[INFO] Finished Known Exploited Vulnerability Analyzer (0 seconds)\r\n[INFO] Finished Dependency Bundling Analyzer (0 seconds)\r\n[INFO] Finished Unused Suppression Rule Analyzer (0 seconds)\r\n[INFO] Analysis Complete (34 seconds)\r\n[INFO] Writing JSON report to: C:\\Users\\CHITUKU\\AppData\\Local\\Temp\\dependency-check-uZRkgp\\dependency-check-report.json\r\n[ERROR] Unable to determine yarn executable to use.\r\n\n\n--REPORT DIR LISTING--\n[FILE] dependency-check-report.json"
+  },
+  "summary": {
+    "totalIssues": 26,
+    "bySeverity": {
+      "critical": 0,
+      "high": 4,
+      "medium": 14,
+      "low": 8,
+      "info": 0
+    },
+    "bySource": {
+      "semgrep": 7,
+      "dependency-check": 19
+    }
+  }
+}

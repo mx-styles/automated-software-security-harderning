@@ -1,0 +1,402 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>New Scan - ASSHS CORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#e2e2e6",
+                        "outline": "#859398",
+                        "tertiary": "#e2daff",
+                        "background": "#111317",
+                        "inverse-primary": "#00677e",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#e6deff",
+                        "secondary": "#f5fff3",
+                        "on-secondary": "#003919",
+                        "on-primary-fixed-variant": "#004e5f",
+                        "surface-container-lowest": "#0c0e11",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#333538",
+                        "surface-dim": "#111317",
+                        "secondary-container": "#34ff8d",
+                        "on-tertiary-fixed-variant": "#4918c8",
+                        "on-primary-fixed": "#001f27",
+                        "primary": "#a8e8ff",
+                        "tertiary-fixed-dim": "#cabeff",
+                        "on-secondary-container": "#007239",
+                        "primary-fixed": "#b4ebff",
+                        "tertiary-container": "#c7baff",
+                        "surface-container": "#1e2023",
+                        "on-primary": "#003642",
+                        "surface-container-high": "#282a2d",
+                        "surface-tint": "#3cd7ff",
+                        "on-surface-variant": "#bbc9cf",
+                        "on-tertiary": "#32009a",
+                        "surface-bright": "#37393d",
+                        "on-tertiary-container": "#5229d1",
+                        "on-secondary-fixed": "#00210c",
+                        "on-secondary-fixed-variant": "#005228",
+                        "surface": "#111317",
+                        "inverse-surface": "#e2e2e6",
+                        "primary-fixed-dim": "#3cd7ff",
+                        "on-primary-container": "#00586b",
+                        "on-error": "#690005",
+                        "secondary-fixed": "#60ff99",
+                        "inverse-on-surface": "#2f3034",
+                        "on-tertiary-fixed": "#1c0062",
+                        "outline-variant": "#3c494e",
+                        "secondary-fixed-dim": "#00e479",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-highest": "#333538",
+                        "primary-container": "#00d4ff",
+                        "surface-container-low": "#1a1c1f",
+                        "on-background": "#e2e2e6",
+                        "accent-cyan": "#00d4ff" /* Custom mapping for standard styling references */
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-tight": "4px",
+                        "gutter": "16px",
+                        "unit": "4px",
+                        "stack-loose": "24px",
+                        "stack-default": "12px",
+                        "container-margin": "24px",
+                        "panel-padding": "12px"
+                    },
+                    "fontFamily": {
+                        "display-md": ["IBM Plex Mono"],
+                        "body-md": ["IBM Plex Sans"],
+                        "label-caps": ["JetBrains Mono"],
+                        "body-lg": ["IBM Plex Sans"],
+                        "headline-sm": ["IBM Plex Mono"],
+                        "data-mono": ["JetBrains Mono"],
+                        "display-lg": ["IBM Plex Mono"]
+                    },
+                    "fontSize": {
+                        "display-md": ["24px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-caps": ["11px", { "lineHeight": "1.2", "letterSpacing": "0.08em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-sm": ["16px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "data-mono": ["13px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "display-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Scanlines Overlay */
+        .scanlines {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.1));
+            background-size: 100% 4px;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111317;
+            border-left: 1px solid #3c494e;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333538;
+            border: 1px solid #3c494e;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #859398;
+        }
+
+        /* Custom Toggle Switch */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #00d4ff;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #00d4ff;
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            transform: translateX(100%);
+            border-color: white;
+        }
+
+        /* Glitch/Flicker Hover */
+        .glitch-hover:hover {
+            animation: flicker 0.15s infinite alternate;
+        }
+        @keyframes flicker {
+            0% { opacity: 1; }
+            50% { opacity: 0.8; box-shadow: 0 0 5px rgba(0, 212, 255, 0.5); }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface h-screen w-screen overflow-hidden flex font-body-md text-body-md selection:bg-primary-container selection:text-on-primary-container">
+<div class="scanlines"></div>
+<!-- SideNavBar -->
+<nav class="hidden md:flex flex-col h-full border-r border-outline-variant docked left-0 w-[220px] bg-surface-container dark:bg-surface-container shrink-0 z-10 relative">
+<div class="px-container-margin py-stack-loose border-b border-outline-variant shrink-0">
+<h1 class="font-display-md text-display-md text-primary truncate" title="ASSHS CORE">ASSHS CORE</h1>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-unit truncate text-xs" title="Terminal Interface">Terminal Interface</p>
+</div>
+<div class="flex-1 overflow-y-auto py-stack-default flex flex-col gap-stack-tight">
+<!-- Inactive -->
+<a class="flex items-center gap-stack-default text-on-surface-variant py-panel-padding px-4 border-l-2 border-transparent hover:bg-surface-variant hover:text-on-surface transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">dashboard</span>
+<span class="font-label-caps text-label-caps uppercase">Dashboard</span>
+</a>
+<!-- Active -->
+<a class="flex items-center gap-stack-default bg-primary-container/10 text-primary border-l-2 border-primary py-panel-padding px-4 scale-[0.99] transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_box</span>
+<span class="font-label-caps text-label-caps uppercase">New Scan</span>
+</a>
+<!-- Inactive -->
+<a class="flex items-center gap-stack-default text-on-surface-variant py-panel-padding px-4 border-l-2 border-transparent hover:bg-surface-variant hover:text-on-surface transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">history_edu</span>
+<span class="font-label-caps text-label-caps uppercase">Scan History</span>
+</a>
+<!-- Inactive -->
+<a class="flex items-center gap-stack-default text-on-surface-variant py-panel-padding px-4 border-l-2 border-transparent hover:bg-surface-variant hover:text-on-surface transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">analytics</span>
+<span class="font-label-caps text-label-caps uppercase">Reports</span>
+</a>
+<!-- Inactive -->
+<a class="flex items-center gap-stack-default text-on-surface-variant py-panel-padding px-4 border-l-2 border-transparent hover:bg-surface-variant hover:text-on-surface transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+<span class="font-label-caps text-label-caps uppercase">Settings</span>
+</a>
+</div>
+<div class="px-container-margin py-stack-default border-t border-outline-variant shrink-0">
+<div class="flex items-center gap-stack-default text-on-surface-variant font-data-mono text-data-mono">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0;">terminal</span>
+<span>v2.4.1</span>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col h-full overflow-hidden relative">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 border-b border-outline-variant bg-surface dark:bg-surface flex justify-between items-center w-full px-container-margin py-unit h-16 shrink-0 z-10">
+<!-- Mobile Menu Trigger & Brand (Visible on mobile) -->
+<div class="flex items-center gap-stack-default md:hidden">
+<button class="text-primary hover:bg-surface-variant/50 p-2 rounded transition-colors duration-150">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-display-md text-display-md font-bold tracking-tighter text-primary uppercase truncate max-w-[200px]" title="AUTOMATED SOFTWARE SECURITY HARDENING SYSTEM">ASSHS</h1>
+</div>
+<!-- Desktop Brand (Hidden on mobile) -->
+<div class="hidden md:flex items-center gap-stack-default overflow-hidden flex-1 mr-gutter">
+<h1 class="font-display-md text-display-md font-bold tracking-tighter text-primary uppercase truncate" title="AUTOMATED SOFTWARE SECURITY HARDENING SYSTEM">AUTOMATED SOFTWARE SECURITY HARDENING SYSTEM</h1>
+</div>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-stack-default shrink-0">
+<span class="font-label-caps text-label-caps text-on-surface-variant hidden sm:inline-block border border-outline-variant px-2 py-1 bg-surface-container-low uppercase">SYSTEM ACTIVE</span>
+<button aria-label="Notifications" class="text-on-surface-variant hover:bg-surface-variant/50 p-2 rounded transition-colors duration-150 relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+</button>
+<div class="w-8 h-8 rounded-sm overflow-hidden border border-outline-variant shrink-0 ml-unit">
+<img alt="User Security Operator Avatar" class="w-full h-full object-cover grayscale opacity-80" data-alt="A gritty, black and white avatar portrait of a cybersecurity operator in a dark, high-tech control room environment, illuminated slightly by cyan screen glare." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsFwYAX31guVWI7HklhkoSduS8rGfN6IxCaLm3zJfC3e2e-c69P8M6W_9qF7IYxj_doK96S8sMMe28Qzj1woLoyJKyYp0PUxWrRdEL9Z2kCZ2e1V_ulg8mCfhzncdHVgVcL5aPLcjH8M6AZ4e3AmdVMQxxYTOQxwxaGoY1Um7CW0-rYe4uzeXWtHMoyiQQoTy3x8nuWRpWa2pZwSZXqsf-H8a0JcCK49rmRyOWoNbbQWtu_JRgLjVko7vWgoP9gmiIc5_1yHGEByw">
+</div>
+</div>
+</header>
+<!-- Canvas -->
+<div class="flex-1 overflow-y-auto bg-background p-container-margin md:p-8 flex flex-col gap-stack-loose pb-24">
+<!-- Page Header -->
+<div class="flex flex-col gap-unit">
+<h2 class="font-display-lg text-display-lg text-on-surface uppercase tracking-tight">NEW SECURITY SCAN</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Configure and launch a hardening analysis</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-stack-loose">
+<!-- Left Column: Source & Options -->
+<div class="lg:col-span-8 flex flex-col gap-stack-loose">
+<!-- Section 1: SOURCE CODE -->
+<section class="border border-outline-variant bg-surface-container-low flex flex-col">
+<div class="border-b border-outline-variant bg-surface-container p-panel-padding flex items-center justify-between">
+<h3 class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">folder_open</span>
+                                SOURCE CODE TARGET
+                            </h3>
+<span class="font-data-mono text-data-mono text-on-surface-variant text-xs">/var/app/repository</span>
+</div>
+<!-- File Browser -->
+<div class="h-[280px] flex flex-col">
+<!-- Breadcrumbs -->
+<div class="px-panel-padding py-2 border-b border-outline-variant bg-surface-container-lowest font-data-mono text-data-mono text-xs flex items-center gap-2 text-on-surface-variant overflow-x-auto whitespace-nowrap">
+<span class="hover:text-primary cursor-pointer transition-colors">root</span>
+<span class="text-outline">/</span>
+<span class="hover:text-primary cursor-pointer transition-colors">src</span>
+<span class="text-outline">/</span>
+<span class="text-on-surface font-semibold">core-modules</span>
+</div>
+<!-- File List -->
+<div class="flex-1 overflow-y-auto p-panel-padding flex flex-col gap-1 font-data-mono text-data-mono text-sm">
+<div class="flex items-center justify-between p-2 hover:bg-surface-variant cursor-pointer group transition-colors border border-transparent hover:border-outline-variant">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-[18px]">folder</span>
+<span class="text-on-surface group-hover:text-primary transition-colors">auth</span>
+</div>
+<span class="text-outline text-xs">--</span>
+</div>
+<div class="flex items-center justify-between p-2 hover:bg-surface-variant cursor-pointer group transition-colors border border-transparent hover:border-outline-variant bg-primary-container/5 border-primary/30">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-[18px]">folder</span>
+<span class="text-primary font-semibold">crypto</span>
+</div>
+<span class="text-outline text-xs">--</span>
+</div>
+<div class="flex items-center justify-between p-2 hover:bg-surface-variant cursor-pointer group transition-colors border border-transparent hover:border-outline-variant">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-[18px]">description</span>
+<span class="text-on-surface group-hover:text-primary transition-colors">main.go</span>
+</div>
+<span class="text-outline text-xs">14.2 KB</span>
+</div>
+<div class="flex items-center justify-between p-2 hover:bg-surface-variant cursor-pointer group transition-colors border border-transparent hover:border-outline-variant">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-[18px]">description</span>
+<span class="text-on-surface group-hover:text-primary transition-colors">config.yaml</span>
+</div>
+<span class="text-outline text-xs">2.1 KB</span>
+</div>
+<div class="flex items-center justify-between p-2 hover:bg-surface-variant cursor-pointer group transition-colors border border-transparent hover:border-outline-variant">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-[18px]">description</span>
+<span class="text-on-surface group-hover:text-primary transition-colors">dependencies.lock</span>
+</div>
+<span class="text-outline text-xs">45.8 KB</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Scan Options -->
+<section class="border border-outline-variant bg-surface-container-low flex flex-col">
+<div class="border-b border-outline-variant bg-surface-container p-panel-padding">
+<h3 class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">tune</span>
+                                ANALYSIS PARAMETERS
+                            </h3>
+</div>
+<div class="p-panel-padding grid grid-cols-1 md:grid-cols-2 gap-stack-default">
+<!-- Toggle 1 -->
+<label class="flex items-center justify-between p-3 border border-outline-variant bg-surface-container-lowest hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="flex flex-col gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Pattern Detection</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">Identify known vulnerability signatures</span>
+</div>
+<div class="relative inline-block w-10 h-5 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-surface border-2 border-outline-variant appearance-none cursor-pointer z-10 top-0 left-0 transition-all duration-200 checked:left-5 checked:border-primary" name="toggle" type="checkbox">
+<span class="toggle-label block overflow-hidden h-5 rounded-full bg-surface-variant cursor-pointer transition-colors duration-200 border border-outline-variant"></span>
+</div>
+</label>
+<!-- Toggle 2 -->
+<label class="flex items-center justify-between p-3 border border-outline-variant bg-surface-container-lowest hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="flex flex-col gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Dependency Audit</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">Scan third-party libraries for CVEs</span>
+</div>
+<div class="relative inline-block w-10 h-5 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-surface border-2 border-outline-variant appearance-none cursor-pointer z-10 top-0 left-0 transition-all duration-200 checked:left-5 checked:border-primary" name="toggle" type="checkbox">
+<span class="toggle-label block overflow-hidden h-5 rounded-full bg-surface-variant cursor-pointer transition-colors duration-200 border border-outline-variant"></span>
+</div>
+</label>
+<!-- Toggle 3 -->
+<label class="flex items-center justify-between p-3 border border-outline-variant bg-surface-container-lowest hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="flex flex-col gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">AI Fix Suggestions</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">Generate automated remediation code</span>
+</div>
+<div class="relative inline-block w-10 h-5 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-surface border-2 border-outline-variant appearance-none cursor-pointer z-10 top-0 left-0 transition-all duration-200 checked:left-5 checked:border-primary" name="toggle" type="checkbox">
+<span class="toggle-label block overflow-hidden h-5 rounded-full bg-surface-variant cursor-pointer transition-colors duration-200 border border-outline-variant"></span>
+</div>
+</label>
+<!-- Toggle 4 -->
+<label class="flex items-center justify-between p-3 border border-outline-variant bg-surface-container-lowest hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="flex flex-col gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Deep SAST</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">Intensive static application analysis</span>
+</div>
+<div class="relative inline-block w-10 h-5 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-surface border-2 border-outline-variant appearance-none cursor-pointer z-10 top-0 left-0 transition-all duration-200 checked:left-5 checked:border-primary" name="toggle" type="checkbox">
+<span class="toggle-label block overflow-hidden h-5 rounded-full bg-surface-variant cursor-pointer transition-colors duration-200 border border-outline-variant"></span>
+</div>
+</label>
+</div>
+</section>
+</div>
+<!-- Right Column: Severity, Notifications, Launch -->
+<div class="lg:col-span-4 flex flex-col gap-stack-loose">
+<!-- Section 3: Severity Threshold -->
+<section class="border border-outline-variant bg-surface-container-low flex flex-col">
+<div class="border-b border-outline-variant bg-surface-container p-panel-padding">
+<h3 class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">warning</span>
+                                SEVERITY THRESHOLD
+                            </h3>
+</div>
+<div class="p-panel-padding flex flex-col gap-stack-default">
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Minimum severity level to flag in final report.</p>
+<div class="flex w-full font-label-caps text-label-caps">
+<button class="flex-1 py-2 text-center border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-variant transition-colors border-r-0">LOW</button>
+<button class="flex-1 py-2 text-center border border-primary bg-primary-container/20 text-primary font-bold shadow-[inset_0_0_8px_rgba(0,212,255,0.3)] transition-colors relative z-10">MED</button>
+<button class="flex-1 py-2 text-center border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-variant transition-colors border-l-0 border-r-0">HIGH</button>
+<button class="flex-1 py-2 text-center border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-variant transition-colors text-error hover:text-error hover:bg-error/10">CRIT</button>
+</div>
+</div>
+</section>
+<!-- Section 4: Notifications -->
+<section class="border border-outline-variant bg-surface-container-low flex flex-col">
+<div class="border-b border-outline-variant bg-surface-container p-panel-padding">
+<h3 class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">mail</span>
+                                NOTIFICATIONS
+                            </h3>
+</div>
+<div class="p-panel-padding flex flex-col gap-stack-default">
+<label class="flex items-start gap-3 cursor-pointer group">
+<div class="mt-0.5">
+<input checked="" class="w-4 h-4 bg-background border-outline-variant text-primary focus:ring-primary focus:ring-offset-background" type="checkbox">
+</div>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Alert upon completion</span>
+</label>
+<div class="flex flex-col gap-1 mt-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">RECIPIENT ALIAS / EMAIL</label>
+<input class="w-full bg-background border border-outline-variant border-b-primary focus:border-b-primary focus:ring-0 text-on-surface font-data-mono text-data-mono p-2 transition-colors" type="text" value="sec-ops-alpha@internal.sys">
+</div>
+</div>
+</section>
+<!-- Launch Button -->
+<button class="w-full bg-primary text-background font-display-md text-display-md py-4 uppercase tracking-wider font-bold glitch-hover border border-transparent hover:border-white transition-all shadow-[0_0_15px_rgba(0,212,255,0.4)] mt-auto flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+                        INITIATE SCAN
+                    </button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

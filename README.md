@@ -24,10 +24,21 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## AI Patch Generation
+
+Patch generation reads server-side credentials from environment variables.
+
+- `AI_PROVIDER`: `openai-compatible` or `anthropic`
+- `AI_API_KEY`: provider API key
+- `AI_BASE_URL`: optional custom API base URL
+- `AI_MODEL`: model name to use
+- `AI_TIMEOUT_MS`: request timeout in milliseconds
+- `AI_TEMPERATURE`: sampling temperature
+
+If these are not set, the app falls back to deterministic patch generation.
 
 ## Deploy on Vercel
 

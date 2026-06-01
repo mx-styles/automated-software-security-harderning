@@ -1,0 +1,236 @@
+[
+  {
+    "id": "patch-001",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity attribute to external script",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.8,
+    "riskReductionEstimate": 0.7,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html"
+    ],
+    "explanation": "The script from tailwindcss.com is loaded without an integrity attribute, making it vulnerable to supply chain attacks where an attacker could modify the hosted file to inject malicious code. Adding an SRI hash ensures the browser only executes the script if its content matches the expected hash. The hash must be computed from the actual file content served by the CDN.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html",
+        "operation": "replace",
+        "oldString": "        <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "        <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha256-REPLACE_WITH_ACTUAL_HASH\"></script>",
+        "reason": "Added integrity attribute with placeholder hash; developer must replace with the correct base64-encoded SHA-256 hash of the resource."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "        <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "        <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha256-REPLACE_WITH_ACTUAL_HASH\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 13
+  },
+  {
+    "id": "patch-005",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity and crossorigin attributes to external script tag",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.9,
+    "riskReductionEstimate": 0.7,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html"
+    ],
+    "explanation": "The script tag loading tailwindcss from CDN is missing the 'integrity' attribute, which is necessary for Subresource Integrity (SRI). Without it, the browser cannot verify that the fetched resource has not been tampered with, exposing the application to XSS and other code injection attacks. This patch adds the integrity attribute with a placeholder hash (to be replaced with the correct base64-encoded SHA-256 hash of the resource) and the required crossorigin=\"anonymous\" attribute for CORS validation. Note: The exact hash must be obtained from the CDN provider (e.g., by computing it from the actual response) and substituted into the placeholder.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha256-REPLACE_THIS_WITH_ACTUAL_HASH\" crossorigin=\"anonymous\"></script>",
+        "reason": "Added integrity attribute to enforce SRI and crossorigin attribute to support CORS, both required for secure external resource loading. The placeholder hash must be replaced with the correct base64-encoded SHA-256 hash of the resource.\n"
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha256-REPLACE_THIS_WITH_ACTUAL_HASH\" crossorigin=\"anonymous\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 5
+  },
+  {
+    "id": "patch-002",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity attribute to external script tag for Subresource Integrity (SRI)",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.95,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html"
+    ],
+    "explanation": "The script tag loading Tailwind CSS from a CDN lacks an 'integrity' attribute, which would allow the browser to verify that the resource has not been tampered with. Without it, an attacker who compromises the CDN can serve malicious JavaScript, leading to XSS. Adding the integrity attribute with a cryptographic hash ensures the browser blocks any modified version of the file.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-<compute_correct_hash>\" crossorigin=\"anonymous\"></script>",
+        "reason": "Added integrity and crossorigin attributes to the external script tag. The correct SHA-384 hash for the resource should be computed and placed in the integrity attribute."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-<compute_correct_hash>\" crossorigin=\"anonymous\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 13
+  },
+  {
+    "id": "patch-003",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity attribute to external script from tailwindcss CDN",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.95,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html"
+    ],
+    "explanation": "The script tag loading tailwindcss from an external CDN lacked the 'integrity' attribute, making it vulnerable to supply-chain attacks. Adding the integrity attribute with a cryptographic hash ensures the browser only executes the resource if it matches the expected hash, mitigating XSS risks. Note: The hash value must be replaced with the actual SHA-256 hash of the resource content, computed using a trusted method.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"></script>",
+        "reason": "Added subresource integrity attribute to prevent XSS via CDN tampering. The hash must be replaced with the actual base64-encoded SHA-256 hash of the resource content."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 5
+  },
+  {
+    "id": "patch-007",
+    "requestId": "req-general-hardening-1",
+    "title": "Fix OS Command Injection by disabling shell: true in spawn",
+    "category": "General Hardening",
+    "severity": "high",
+    "status": "Generated",
+    "confidence": 0.95,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\lib\\scan.ts"
+    ],
+    "explanation": "The original code used { shell: true } when spawning a child process for Windows batch commands, which passes the command string to a shell (cmd.exe) for execution. This allows an attacker to inject additional commands via specially crafted arguments. By setting shell: false, we avoid the shell layer. For batch files, we explicitly spawn cmd.exe with /c and pass the command and arguments as an array, preventing injection through shell metacharacters.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\lib\\scan.ts",
+        "operation": "replace",
+        "oldString": "    const childProcess = isWindowsBatchCommand\n      ? spawn([\n          command,\n          ...args.map((a) => `\"${a.replaceAll('\"', '\\\\\"')}\"`),\n        ].join(\" \"), {\n          cwd,\n          shell: true,\n          windowsHide: true,\n        })\n      : spawn(command, args, {\n          cwd,\n          shell: false,\n          windowsHide: true,\n        });",
+        "newString": "    const childProcess = isWindowsBatchCommand\n      ? spawn('cmd.exe', ['/c', command, ...args], {\n          cwd,\n          shell: false,\n          windowsHide: true,\n        })\n      : spawn(command, args, {\n          cwd,\n          shell: false,\n          windowsHide: true,\n        });",
+        "reason": "Replace shell: true with shell: false to prevent command injection. For Windows batch files, spawn cmd.exe directly with /c and pass arguments as an array."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\lib\\scan.ts",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "    const childProcess = isWindowsBatchCommand\n      ? spawn([\n          command,\n          ...args.map((a) => `\"${a.replaceAll('\"', '\\\\\"')}\"`),\n        ].join(\" \"), {\n          cwd,\n          shell: true,\n          windowsHide: true,\n        })\n      : spawn(command, args, {\n          cwd,\n          shell: false,\n          windowsHide: true,\n        });",
+              "new": "    const childProcess = isWindowsBatchCommand\n      ? spawn('cmd.exe', ['/c', command, ...args], {\n          cwd,\n          shell: false,\n          windowsHide: true,\n        })\n      : spawn(command, args, {\n          cwd,\n          shell: false,\n          windowsHide: true,\n        });"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 167
+  },
+  {
+    "id": "patch-006",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add Subresource Integrity attribute to external script",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.7,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\stitch-patch-review-raw.html"
+    ],
+    "explanation": "The script from cdn.tailwindcss.com lacks an integrity attribute, making it vulnerable to CDN compromise. Added integrity and crossorigin attributes to enable SRI verification. Note: The hash placeholder 'AAAAAAAA...' must be replaced with the correct base64-encoded cryptographic hash of the resource.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\stitch-patch-review-raw.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\" crossorigin=\"anonymous\"></script>",
+        "reason": "Add integrity and crossorigin attributes to enforce subresource integrity on the external script, preventing tampering of the resource."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\stitch-patch-review-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\" crossorigin=\"anonymous\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 14
+  }
+]

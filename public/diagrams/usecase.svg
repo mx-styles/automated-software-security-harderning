@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" width="920" height="640">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a0e1a"/><stop offset="100%" stop-color="#141a2e"/></linearGradient>
+<linearGradient id="bx" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#162240"/><stop offset="100%" stop-color="#1a2d4a"/></linearGradient>
+<rect width="920" height="640" fill="url(#bg)"/>
+<text x="460" y="30" font-size="17" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">USE-CASE DIAGRAM — Automated Software Security Hardening System</text>
+<text x="460" y="50" font-size="11" fill="#a0b0c0" text-anchor="middle" font-family="monospace" font-weight="normal">Four actors interact with the system through nine primary use cases</text>
+<circle cx="120" cy="138" r="8" fill="none" stroke="#00d4ff" stroke-width="2"/>
+<line x1="120" y1="138" x2="120" y2="174" stroke="#00d4ff" stroke-width="2"/>
+<line x1="102" y1="147" x2="138" y2="147" stroke="#00d4ff" stroke-width="2"/>
+<line x1="120" y1="156" x2="102" y2="183" stroke="#00d4ff" stroke-width="2"/>
+<line x1="120" y1="156" x2="138" y2="183" stroke="#00d4ff" stroke-width="2"/>
+<text x="120" y="196" font-size="11" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="normal">Developer / User</text>
+<circle cx="120" cy="348" r="8" fill="none" stroke="#ffd700" stroke-width="2"/>
+<line x1="120" y1="348" x2="120" y2="384" stroke="#ffd700" stroke-width="2"/>
+<line x1="102" y1="357" x2="138" y2="357" stroke="#ffd700" stroke-width="2"/>
+<line x1="120" y1="366" x2="102" y2="393" stroke="#ffd700" stroke-width="2"/>
+<line x1="120" y1="366" x2="138" y2="393" stroke="#ffd700" stroke-width="2"/>
+<text x="120" y="406" font-size="11" fill="#ffd700" text-anchor="middle" font-family="monospace" font-weight="normal">AI Provider</text>
+<circle cx="120" cy="468" r="8" fill="none" stroke="#00ff88" stroke-width="2"/>
+<line x1="120" y1="468" x2="120" y2="504" stroke="#00ff88" stroke-width="2"/>
+<line x1="102" y1="477" x2="138" y2="477" stroke="#00ff88" stroke-width="2"/>
+<line x1="120" y1="486" x2="102" y2="513" stroke="#00ff88" stroke-width="2"/>
+<line x1="120" y1="486" x2="138" y2="513" stroke="#00ff88" stroke-width="2"/>
+<text x="120" y="526" font-size="11" fill="#00ff88" text-anchor="middle" font-family="monospace" font-weight="normal">Semgrep Engine</text>
+<circle cx="120" cy="558" r="8" fill="none" stroke="#ff6b6b" stroke-width="2"/>
+<line x1="120" y1="558" x2="120" y2="594" stroke="#ff6b6b" stroke-width="2"/>
+<line x1="102" y1="567" x2="138" y2="567" stroke="#ff6b6b" stroke-width="2"/>
+<line x1="120" y1="576" x2="102" y2="603" stroke="#ff6b6b" stroke-width="2"/>
+<line x1="120" y1="576" x2="138" y2="603" stroke="#ff6b6b" stroke-width="2"/>
+<text x="120" y="616" font-size="11" fill="#ff6b6b" text-anchor="middle" font-family="monospace" font-weight="normal">OWASP Dep-Check</text>
+<ellipse cx="370" cy="120" rx="115" ry="42" fill="url(#bx)" stroke="#00d4ff" stroke-width="1.5" opacity="0.9"/>
+<text x="370" y="115" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="bold">UC-01: Initiate Scan</text>
+<text x="370" y="129" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="normal">Select target &amp; configure</text>
+<ellipse cx="570" cy="120" rx="115" ry="42" fill="url(#bx)" stroke="#00d4ff" stroke-width="1.5" opacity="0.9"/>
+<text x="570" y="115" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="bold">UC-02: Static Analysis</text>
+<text x="570" y="129" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="normal">Run Semgrep pattern scan</text>
+<ellipse cx="370" cy="220" rx="115" ry="42" fill="url(#bx)" stroke="#00d4ff" stroke-width="1.5" opacity="0.9"/>
+<text x="370" y="215" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="bold">UC-03: Dependency Audit</text>
+<text x="370" y="229" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="normal">Check CVEs via OWASP</text>
+<ellipse cx="570" cy="220" rx="115" ry="42" fill="url(#bx)" stroke="#00d4ff" stroke-width="1.5" opacity="0.9"/>
+<text x="570" y="215" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="bold">UC-04: AI Patch Gen</text>
+<text x="570" y="229" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="normal">Generate remediation</text>
+<ellipse cx="370" cy="320" rx="115" ry="42" fill="url(#bx)" stroke="#00d4ff" stroke-width="1.5" opacity="0.9"/>
+<text x="370" y="315" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="bold">UC-05: Review Patches</text>
+<text x="370" y="329" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="normal">Approve/reject candidates</text>
+<ellipse cx="570" cy="320" rx="115" ry="42" fill="url(#bx)" stroke="#00d4ff" stroke-width="1.5" opacity="0.9"/>
+<text x="570" y="315" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="bold">UC-06: Apply Patches</text>
+<text x="570" y="329" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="normal">With backup &amp; rollback</text>
+<ellipse cx="370" cy="420" rx="115" ry="42" fill="url(#bx)" stroke="#00d4ff" stroke-width="1.5" opacity="0.9"/>
+<text x="370" y="415" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="bold">UC-07: Verify Results</text>
+<text x="370" y="429" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="normal">Before/after comparison</text>
+<ellipse cx="570" cy="420" rx="115" ry="42" fill="url(#bx)" stroke="#00d4ff" stroke-width="1.5" opacity="0.9"/>
+<text x="570" y="415" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="bold">UC-08: Configure System</text>
+<text x="570" y="429" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="normal">Set AI provider &amp; params</text>
+<ellipse cx="470" cy="530" rx="115" ry="42" fill="url(#bx)" stroke="#00d4ff" stroke-width="1.5" opacity="0.9"/>
+<text x="470" y="525" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="bold">UC-09: View Reports</text>
+<text x="470" y="539" font-size="9" fill="#c0d0e0" text-anchor="middle" font-family="monospace" font-weight="normal">Download &amp; review findings</text>
+<line x1="235" y1="170" x2="310" y2="120" stroke="#607080" stroke-width="1.2"/>
+<polygon points="310,120 304.49641359729105,128.34928360447273 300.17620497944483,121.86897067770337" fill="#607080" stroke="none"/>
+<line x1="235" y1="200" x2="310" y2="220" stroke="#607080" stroke-width="1.2"/>
+<polygon points="310,220 300.097001238345,221.38946591417698 302.1037724834662,213.86407374497267" fill="#607080" stroke="none"/>
+<line x1="235" y1="250" x2="310" y2="320" stroke="#607080" stroke-width="1.2"/>
+<polygon points="310,320 300.60946265979044,316.5622960479224 305.9236074994331,310.86856943401955" fill="#607080" stroke="none"/>
+<line x1="235" y1="280" x2="310" y2="320" stroke="#607080" stroke-width="1.2"/>
+<polygon points="310,320 300.04043432440443,319.1016395191804 303.7055481343682,312.22955112549835" fill="#607080" stroke="none"/>
+<line x1="235" y1="310" x2="310" y2="420" stroke="#607080" stroke-width="1.2"/>
+<polygon points="310,420 301.5938434213107,414.58367914774635 308.0288050654346,410.19620529948" fill="#607080" stroke="none"/>
+<line x1="235" y1="330" x2="310" y2="420" stroke="#607080" stroke-width="1.2"/>
+<polygon points="310,420 301.11191663272854,415.4172089228907 307.09510577726934,410.43121796910674" fill="#607080" stroke="none"/>
+<line x1="235" y1="370" x2="310" y2="530" stroke="#607080" stroke-width="1.2"/>
+<polygon points="310,530 302.5646819420078,523.3129942891833 309.6167282994009,520.0073475591553" fill="#607080" stroke="none"/>
+<line x1="235" y1="360" x2="310" y2="220" stroke="#607080" stroke-width="1.2" stroke-dasharray="5,3"/>
+<polygon points="310,220 309.0831974510599,229.95788497052746 302.21790807692213,226.2800513772394" fill="#607080" stroke="none"/>
+<line x1="235" y1="480" x2="310" y2="120" stroke="#607080" stroke-width="1.2" stroke-dasharray="5,3"/>
+<polygon points="310,120 311.9337862418333,129.81124206055972 304.3091275976964,128.22277150969788" fill="#607080" stroke="none"/>
+<line x1="235" y1="570" x2="310" y2="220" stroke="#607080" stroke-width="1.2" stroke-dasharray="5,3"/>
+<polygon points="310,220 311.87785124456445,229.8221013384758 304.262367340656,228.1902119304954" fill="#607080" stroke="none"/>
+<rect x="300" y="58" width="580" height="540" rx="12" fill="none" stroke="#00d4ff" stroke-width="1" stroke-dasharray="8,4" opacity="0.35"/>
+<text x="550" y="82" font-size="10" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">Automated Software Security Hardening System</text>
+</defs>
+</svg>

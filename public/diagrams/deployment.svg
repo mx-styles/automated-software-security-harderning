@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 580" width="950" height="580">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a0e1a"/><stop offset="100%" stop-color="#141a2e"/></linearGradient>
+<linearGradient id="nd" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a2d1a"/><stop offset="100%" stop-color="#2a4d2a"/></linearGradient>
+<rect width="950" height="580" fill="url(#bg)"/>
+<text x="475" y="28" font-size="17" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">PHYSICAL / DEPLOYMENT DIAGRAM</text>
+<text x="475" y="48" font-size="11" fill="#a0b0c0" text-anchor="middle" font-family="monospace" font-weight="normal">Single Node.js process topology with OS and network dependencies</text>
+<rect x="30" y="75" width="890" height="450" rx="10" ry="10" fill="#0d1b2a" stroke="#00d4ff" stroke-width="2" opacity="0.65"/>
+<text x="55" y="100" font-size="12" fill="#00d4ff" text-anchor="start" font-family="monospace" font-weight="bold">DEVELOPER MACHINE (Windows / macOS / Linux)</text>
+<rect x="70" y="130" width="260" height="160" rx="6" ry="6" fill="url(#nd)" stroke="#00ff88" stroke-width="2" opacity="1.0"/>
+<text x="200" y="160" font-size="14" fill="#00ff88" text-anchor="middle" font-family="monospace" font-weight="bold">Node.js Process</text>
+<text x="200" y="182" font-size="11" fill="#a0d0a0" text-anchor="middle" font-family="monospace" font-weight="normal">Next.js 16 Server</text>
+<text x="200" y="200" font-size="10" fill="#80b080" text-anchor="middle" font-family="monospace" font-weight="normal">Port 3456 (localhost)</text>
+<line x1="90" y1="210" x2="330" y2="210" stroke="#406040" stroke-width="1"/>
+<text x="200" y="228" font-size="10" fill="#c0e0c0" text-anchor="middle" font-family="monospace" font-weight="normal">Presentation Layer (React)</text>
+<text x="200" y="245" font-size="10" fill="#c0e0c0" text-anchor="middle" font-family="monospace" font-weight="normal">API Routes (Node.js)</text>
+<text x="200" y="262" font-size="10" fill="#c0e0c0" text-anchor="middle" font-family="monospace" font-weight="normal">Business Logic (lib/*)</text>
+<rect x="700" y="130" width="200" height="110" rx="6" ry="6" fill="#1a1a2e" stroke="#00d4ff" stroke-width="2" opacity="1.0"/>
+<text x="800" y="160" font-size="13" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">Web Browser</text>
+<text x="800" y="180" font-size="10" fill="#a0c0d0" text-anchor="middle" font-family="monospace" font-weight="normal">React 19 UI</text>
+<text x="800" y="197" font-size="10" fill="#a0c0d0" text-anchor="middle" font-family="monospace" font-weight="normal">Dark Industrial Theme</text>
+<line x1="800" y1="130" x2="800" y2="95" stroke="#00d4ff" stroke-width="1.5"/>
+<polygon points="800,95 803.8941834230865,104.21060994002885 796.1058165769135,104.21060994002885" fill="#00d4ff" stroke="none"/>
+<text x="800" y="90" font-size="9" fill="#607080" text-anchor="middle" font-family="monospace" font-weight="normal">HTTP (localhost)</text>
+<line x1="800" y1="95" x2="800" y2="130" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="800,130 796.1058165769135,120.78939005997115 803.8941834230865,120.78939005997115" fill="#00d4ff" stroke="none"/>
+<rect x="380" y="130" width="270" height="160" rx="6" ry="6" fill="#1a1a2e" stroke="#f472b6" stroke-width="2" opacity="1.0"/>
+<text x="515" y="160" font-size="13" fill="#f472b6" text-anchor="middle" font-family="monospace" font-weight="bold">File System Storage</text>
+<text x="515" y="182" font-size="10" fill="#d0a0b0" text-anchor="middle" font-family="monospace" font-weight="normal">./hardening/scan-cache/</text>
+<text x="515" y="199" font-size="10" fill="#d0a0b0" text-anchor="middle" font-family="monospace" font-weight="normal">./hardening/patch-queue/</text>
+<text x="515" y="216" font-size="10" fill="#d0a0b0" text-anchor="middle" font-family="monospace" font-weight="normal">./hardening/backups/</text>
+<text x="515" y="236" font-size="10" fill="#d0a0b0" text-anchor="middle" font-family="monospace" font-weight="normal">Target Source Code</text>
+<line x1="330" y1="210" x2="380" y2="210" stroke="#f472b6" stroke-width="1.5"/>
+<polygon points="380,210 370.78939005997114,213.8941834230865 370.78939005997114,206.1058165769135" fill="#f472b6" stroke="none"/>
+<line x1="380" y1="220" x2="330" y2="220" stroke="#f472b6" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="330,220 339.21060994002886,216.1058165769135 339.21060994002886,223.8941834230865" fill="#f472b6" stroke="none"/>
+<rect x="70" y="330" width="260" height="100" rx="6" ry="6" fill="#1a1a2e" stroke="#ffd700" stroke-width="2" opacity="1.0"/>
+<text x="200" y="358" font-size="12" fill="#ffd700" text-anchor="middle" font-family="monospace" font-weight="bold">WSL (Windows Subsystem</text>
+<text x="200" y="375" font-size="11" fill="#ffd700" text-anchor="middle" font-family="monospace" font-weight="normal">for Linux) — Windows Only</text>
+<text x="200" y="395" font-size="10" fill="#c0b060" text-anchor="middle" font-family="monospace" font-weight="normal">Semgrep CLI execution</text>
+<text x="200" y="412" font-size="10" fill="#c0b060" text-anchor="middle" font-family="monospace" font-weight="normal">Bash shell environment</text>
+<line x1="200" y1="330" x2="200" y2="290" stroke="#ffd700" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="200,290 203.8941834230865,299.21060994002886 196.1058165769135,299.21060994002886" fill="#ffd700" stroke="none"/>
+<rect x="380" y="330" width="260" height="100" rx="6" ry="6" fill="#1a1a2e" stroke="#a78bfa" stroke-width="2" opacity="1.0"/>
+<text x="510" y="358" font-size="12" fill="#a78bfa" text-anchor="middle" font-family="monospace" font-weight="bold">AI Provider (Cloud API)</text>
+<text x="510" y="378" font-size="11" fill="#c0b0e0" text-anchor="middle" font-family="monospace" font-weight="normal">OpenAI Compatible</text>
+<text x="510" y="395" font-size="11" fill="#c0b0e0" text-anchor="middle" font-family="monospace" font-weight="normal">or Anthropic Claude</text>
+<line x1="510" y1="290" x2="510" y2="330" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="510,330 506.10581657691347,320.78939005997114 513.8941834230865,320.78939005997114" fill="#a78bfa" stroke="none"/>
+<line x1="510" y1="330" x2="510" y2="290" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="510,290 513.8941834230865,299.21060994002886 506.10581657691347,299.21060994002886" fill="#a78bfa" stroke="none"/>
+<text x="530" y="310" font-size="9" fill="#607080" text-anchor="middle" font-family="monospace" font-weight="normal">HTTPS</text>
+<rect x="700" y="330" width="220" height="100" rx="6" ry="6" fill="#1a1a2e" stroke="#00ff88" stroke-width="2" opacity="1.0"/>
+<text x="810" y="358" font-size="12" fill="#00ff88" text-anchor="middle" font-family="monospace" font-weight="bold">Semgrep CLI</text>
+<text x="810" y="378" font-size="11" fill="#a0d0a0" text-anchor="middle" font-family="monospace" font-weight="normal">(Linux/macOS native)</text>
+<text x="810" y="395" font-size="10" fill="#80b080" text-anchor="middle" font-family="monospace" font-weight="normal">Static code analysis</text>
+<line x1="700" y1="380" x2="650" y2="290" stroke="#00ff88" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polygon points="650,290 657.8771963830616,296.1603390444586 651.0689388353757,299.94270434872857" fill="#00ff88" stroke="none"/>
+</defs>
+</svg>

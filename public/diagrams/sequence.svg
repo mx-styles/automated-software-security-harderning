@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" width="1100" height="720">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a0e1a"/><stop offset="100%" stop-color="#141a2e"/></linearGradient>
+<rect width="1100" height="720" fill="url(#bg)"/>
+<text x="550" y="28" font-size="17" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">SEQUENCE DIAGRAM — Full Scan-to-Patch Workflow</text>
+<text x="550" y="48" font-size="11" fill="#a0b0c0" text-anchor="middle" font-family="monospace" font-weight="normal">Twelve-step interaction sequence with automated rollback safety</text>
+<line x1="100" y1="105" x2="100" y2="700" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="6,4"/>
+<rect x="65" y="70" width="70" height="32" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="2" opacity="1.0"/>
+<text x="100" y="90" font-size="11" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">User</text>
+<line x1="260" y1="105" x2="260" y2="700" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="6,4"/>
+<rect x="225" y="70" width="70" height="32" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="2" opacity="1.0"/>
+<text x="260" y="90" font-size="11" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">Pipeline</text>
+<line x1="420" y1="105" x2="420" y2="700" stroke="#00ff88" stroke-width="1.5" stroke-dasharray="6,4"/>
+<rect x="385" y="70" width="70" height="32" rx="4" ry="4" fill="#0d1b2a" stroke="#00ff88" stroke-width="2" opacity="1.0"/>
+<text x="420" y="90" font-size="11" fill="#00ff88" text-anchor="middle" font-family="monospace" font-weight="bold">Semgrep</text>
+<line x1="560" y1="105" x2="560" y2="700" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="6,4"/>
+<rect x="525" y="70" width="70" height="32" rx="4" ry="4" fill="#0d1b2a" stroke="#ff6b6b" stroke-width="2" opacity="1.0"/>
+<text x="560" y="90" font-size="11" fill="#ff6b6b" text-anchor="middle" font-family="monospace" font-weight="bold">Dep-Check</text>
+<line x1="700" y1="105" x2="700" y2="700" stroke="#ffd700" stroke-width="1.5" stroke-dasharray="6,4"/>
+<rect x="665" y="70" width="70" height="32" rx="4" ry="4" fill="#0d1b2a" stroke="#ffd700" stroke-width="2" opacity="1.0"/>
+<text x="700" y="90" font-size="11" fill="#ffd700" text-anchor="middle" font-family="monospace" font-weight="bold">AI Module</text>
+<line x1="840" y1="105" x2="840" y2="700" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="6,4"/>
+<rect x="805" y="70" width="70" height="32" rx="4" ry="4" fill="#0d1b2a" stroke="#a78bfa" stroke-width="2" opacity="1.0"/>
+<text x="840" y="90" font-size="11" fill="#a78bfa" text-anchor="middle" font-family="monospace" font-weight="bold">Patch Engine</text>
+<line x1="980" y1="105" x2="980" y2="700" stroke="#f472b6" stroke-width="1.5" stroke-dasharray="6,4"/>
+<rect x="945" y="70" width="70" height="32" rx="4" ry="4" fill="#0d1b2a" stroke="#f472b6" stroke-width="2" opacity="1.0"/>
+<text x="980" y="90" font-size="11" fill="#f472b6" text-anchor="middle" font-family="monospace" font-weight="bold">File System</text>
+<line x1="100" y1="130" x2="260" y2="130" stroke="#e0e0e0" stroke-width="1.5"/>
+<polygon points="260,130 250.78939005997114,133.8941834230865 250.78939005997114,126.1058165769135" fill="#e0e0e0" stroke="none"/>
+<text x="180" y="120" font-size="8.5" fill="#e0e0e0" text-anchor="middle" font-family="monospace" font-weight="normal">1. Select target &amp; configure</text>
+<line x1="100" y1="155" x2="260" y2="155" stroke="#e0e0e0" stroke-width="1.5"/>
+<polygon points="260,155 250.78939005997114,158.8941834230865 250.78939005997114,151.1058165769135" fill="#e0e0e0" stroke="none"/>
+<text x="180" y="145" font-size="8.5" fill="#e0e0e0" text-anchor="middle" font-family="monospace" font-weight="normal">2. Initiate scan</text>
+<line x1="260" y1="185" x2="420" y2="185" stroke="#00ff88" stroke-width="1.5"/>
+<polygon points="420,185 410.78939005997114,188.8941834230865 410.78939005997114,181.1058165769135" fill="#00ff88" stroke="none"/>
+<text x="340" y="175" font-size="8.5" fill="#00ff88" text-anchor="middle" font-family="monospace" font-weight="normal">3. Run Semgrep scan</text>
+<line x1="260" y1="215" x2="560" y2="215" stroke="#ff6b6b" stroke-width="1.5"/>
+<polygon points="560,215 550.7893900599712,218.8941834230865 550.7893900599712,211.1058165769135" fill="#ff6b6b" stroke="none"/>
+<text x="410" y="205" font-size="8.5" fill="#ff6b6b" text-anchor="middle" font-family="monospace" font-weight="normal">4. Run OWASP Dep-Check</text>
+<path d="M245,248 Q205,233 205,248 Q205,263 245,263" fill="none" stroke="#e0e0e0" stroke-width="1.5"/>
+<line x1="245" y1="263" x2="260" y2="263" stroke="#e0e0e0" stroke-width="1.5"/>
+<polygon points="260,263 250.78939005997114,266.89418342308653 250.78939005997114,259.10581657691347" fill="#e0e0e0" stroke="none"/>
+<text x="190" y="238" font-size="8.5" fill="#e0e0e0" text-anchor="middle" font-family="monospace" font-weight="normal">5. Normalise &amp; group findings</text>
+<line x1="260" y1="278" x2="840" y2="278" stroke="#a78bfa" stroke-width="1.5"/>
+<polygon points="840,278 830.7893900599712,281.89418342308653 830.7893900599712,274.10581657691347" fill="#a78bfa" stroke="none"/>
+<text x="550" y="268" font-size="8.5" fill="#a78bfa" text-anchor="middle" font-family="monospace" font-weight="normal">6. Extract context per finding</text>
+<line x1="260" y1="308" x2="700" y2="308" stroke="#ffd700" stroke-width="1.5"/>
+<polygon points="700,308 690.7893900599712,311.89418342308653 690.7893900599712,304.10581657691347" fill="#ffd700" stroke="none"/>
+<text x="480" y="298" font-size="8.5" fill="#ffd700" text-anchor="middle" font-family="monospace" font-weight="normal">7. Request AI patch gen</text>
+<path d="M685,338 Q645,323 645,338 Q645,353 685,353" fill="none" stroke="#ffd700" stroke-width="1.5"/>
+<line x1="685" y1="353" x2="700" y2="353" stroke="#ffd700" stroke-width="1.5"/>
+<polygon points="700,353 690.7893900599712,356.89418342308653 690.7893900599712,349.10581657691347" fill="#ffd700" stroke="none"/>
+<text x="630" y="328" font-size="8.5" fill="#ffd700" text-anchor="middle" font-family="monospace" font-weight="normal">8. Generate patch recs</text>
+<line x1="700" y1="368" x2="260" y2="368" stroke="#e0e0e0" stroke-width="1.5"/>
+<polygon points="260,368 269.21060994002886,364.10581657691347 269.21060994002886,371.89418342308653" fill="#e0e0e0" stroke="none"/>
+<text x="480" y="358" font-size="8.5" fill="#e0e0e0" text-anchor="middle" font-family="monospace" font-weight="normal">9. Return structured patches</text>
+<line x1="840" y1="398" x2="260" y2="398" stroke="#e0e0e0" stroke-width="1.5"/>
+<polygon points="260,398 269.21060994002886,394.10581657691347 269.21060994002886,401.89418342308653" fill="#e0e0e0" stroke="none"/>
+<text x="550" y="388" font-size="8.5" fill="#e0e0e0" text-anchor="middle" font-family="monospace" font-weight="normal">10. Validate patch queue</text>
+<line x1="100" y1="428" x2="260" y2="428" stroke="#e0e0e0" stroke-width="1.5"/>
+<polygon points="260,428 250.78939005997114,431.89418342308653 250.78939005997114,424.10581657691347" fill="#e0e0e0" stroke="none"/>
+<text x="180" y="418" font-size="8.5" fill="#e0e0e0" text-anchor="middle" font-family="monospace" font-weight="normal">11. Display for review</text>
+<line x1="100" y1="458" x2="260" y2="458" stroke="#e0e0e0" stroke-width="1.5"/>
+<polygon points="260,458 250.78939005997114,461.89418342308653 250.78939005997114,454.10581657691347" fill="#e0e0e0" stroke="none"/>
+<text x="180" y="448" font-size="8.5" fill="#e0e0e0" text-anchor="middle" font-family="monospace" font-weight="normal">12. User approves patches</text>
+<line x1="260" y1="488" x2="840" y2="488" stroke="#f472b6" stroke-width="1.5"/>
+<polygon points="840,488 830.7893900599712,491.89418342308653 830.7893900599712,484.10581657691347" fill="#f472b6" stroke="none"/>
+<text x="550" y="478" font-size="8.5" fill="#f472b6" text-anchor="middle" font-family="monospace" font-weight="normal">13. Create file backups</text>
+<line x1="840" y1="518" x2="980" y2="518" stroke="#f472b6" stroke-width="1.5"/>
+<polygon points="980,518 970.7893900599712,521.8941834230865 970.7893900599712,514.1058165769135" fill="#f472b6" stroke="none"/>
+<text x="910" y="508" font-size="8.5" fill="#f472b6" text-anchor="middle" font-family="monospace" font-weight="normal">14. Write backup files</text>
+<line x1="260" y1="548" x2="840" y2="548" stroke="#a78bfa" stroke-width="1.5"/>
+<polygon points="840,548 830.7893900599712,551.8941834230865 830.7893900599712,544.1058165769135" fill="#a78bfa" stroke="none"/>
+<text x="550" y="538" font-size="8.5" fill="#a78bfa" text-anchor="middle" font-family="monospace" font-weight="normal">15. Apply patch operations</text>
+<line x1="840" y1="578" x2="980" y2="578" stroke="#a78bfa" stroke-width="1.5"/>
+<polygon points="980,578 970.7893900599712,581.8941834230865 970.7893900599712,574.1058165769135" fill="#a78bfa" stroke="none"/>
+<text x="910" y="568" font-size="8.5" fill="#a78bfa" text-anchor="middle" font-family="monospace" font-weight="normal">16. Write patched files</text>
+<path d="M245,608 Q205,593 205,608 Q205,623 245,623" fill="none" stroke="#e0e0e0" stroke-width="1.5"/>
+<line x1="245" y1="623" x2="260" y2="623" stroke="#e0e0e0" stroke-width="1.5"/>
+<polygon points="260,623 250.78939005997114,626.8941834230865 250.78939005997114,619.1058165769135" fill="#e0e0e0" stroke="none"/>
+<text x="190" y="598" font-size="8.5" fill="#e0e0e0" text-anchor="middle" font-family="monospace" font-weight="normal">17. Verify file integrity</text>
+<line x1="100" y1="638" x2="260" y2="638" stroke="#e0e0e0" stroke-width="1.5"/>
+<polygon points="260,638 250.78939005997114,641.8941834230865 250.78939005997114,634.1058165769135" fill="#e0e0e0" stroke="none"/>
+<text x="180" y="628" font-size="8.5" fill="#e0e0e0" text-anchor="middle" font-family="monospace" font-weight="normal">18. Display verification report</text>
+</defs>
+</svg>

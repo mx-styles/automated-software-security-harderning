@@ -1,0 +1,781 @@
+{
+  "queue": {
+    "queueId": "queue-1779646221311",
+    "targetPath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening",
+    "generatedAt": "2026-05-24T18:10:21.311Z",
+    "groups": [
+      {
+        "groupId": "group-1-weak-cryptography",
+        "category": "Weak Cryptography",
+        "findings": [
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard-raw.html:13",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard-raw.html",
+            "line": 13,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          },
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard.html:13",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard.html",
+            "line": 13,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          },
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-config-raw.html:5",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-config-raw.html",
+            "line": 5,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          },
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-pipeline-raw.html:5",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-pipeline-raw.html",
+            "line": 5,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          },
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-results-raw.html:5",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-results-raw.html",
+            "line": 5,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          },
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/stitch-patch-review-raw.html:14",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/stitch-patch-review-raw.html",
+            "line": 14,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          }
+        ]
+      },
+      {
+        "groupId": "group-2-general-hardening",
+        "category": "General Hardening",
+        "findings": [
+          {
+            "id": "javascript.lang.security.audit.spawn-shell-true.spawn-shell-true:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/lib/scan.ts:128",
+            "title": "Found '$SPAWN' with '{shell: true}'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use '{shell: false}' instead.",
+            "severity": "high",
+            "category": "General Hardening",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/lib/scan.ts",
+            "line": 128,
+            "message": "Found '$SPAWN' with '{shell: true}'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use '{shell: false}' instead.",
+            "codeSnippet": "Found '$SPAWN' with '{shell: true}'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use '{shell: false}' instead.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A03_2021-Injection"
+            ]
+          }
+        ]
+      }
+    ],
+    "patchRequests": [
+      {
+        "requestId": "req-weak-cryptography-6",
+        "category": "Weak Cryptography",
+        "findings": [
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard-raw.html:13",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard-raw.html",
+            "line": 13,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          },
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard.html:13",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard.html",
+            "line": 13,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          },
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-config-raw.html:5",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-config-raw.html",
+            "line": 5,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          },
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-pipeline-raw.html:5",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-pipeline-raw.html",
+            "line": 5,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          },
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-results-raw.html:5",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-results-raw.html",
+            "line": 5,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          },
+          {
+            "id": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/stitch-patch-review-raw.html:14",
+            "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "severity": "medium",
+            "category": "Weak Cryptography",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/stitch-patch-review-raw.html",
+            "line": 14,
+            "message": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "codeSnippet": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures"
+            ]
+          }
+        ],
+        "context": [
+          {
+            "findingId": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard-raw.html:13",
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html",
+            "startLine": 1,
+            "endLine": 33,
+            "imports": [],
+            "declaration": null,
+            "relatedCalls": [],
+            "nearbyCode": "<!DOCTYPE html><html class=\"dark\" lang=\"en\" style=\"\"><head>\n<meta charset=\"utf-8\">\n<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\">\n<title>ASSHS Dashboard</title>\n<!-- Google Fonts -->\n<link href=\"https://fonts.googleapis.com\" rel=\"preconnect\">\n<link crossorigin=\"\" href=\"https://fonts.gstatic.com\" rel=\"preconnect\">\n<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap\" rel=\"stylesheet\">\n<!-- Material Symbols -->\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">\n<!-- Tailwind CSS -->\n<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n<!-- Tailwind Config -->\n<script id=\"tailwind-config\">\n        tailwind.config = {\n            darkMode: \"class\",\n            theme: {\n                extend: {\n                    \"colors\": {\n                        \"on-surface\": \"#e2e2e6\",\n                        \"outline\": \"#859398\",\n                        \"tertiary\": \"#e2daff\",\n                        \"background\": \"#111317\",\n                        \"inverse-primary\": \"#00677e\",\n                        \"error-container\": \"#93000a\",\n                        \"tertiary-fixed\": \"#e6deff\",\n                        \"secondary\": \"#f5fff3\",\n                        \"on-secondary\": \"#003919\",\n                        \"on-primary-fixed-variant\": \"#004e5f\",\n                        \"surface-container-lowest\": \"#0c0e11\",\n                        \"error\": \"#ffb4ab\",\n                        \"surface-variant\": \"#333538\","
+          },
+          {
+            "findingId": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/dashboard.html:13",
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html",
+            "startLine": 1,
+            "endLine": 33,
+            "imports": [],
+            "declaration": null,
+            "relatedCalls": [],
+            "nearbyCode": "<!DOCTYPE html><html class=\"dark\" lang=\"en\" style=\"\"><head>\n<meta charset=\"utf-8\">\n<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\">\n<title>ASSHS Dashboard</title>\n<!-- Google Fonts -->\n<link href=\"https://fonts.googleapis.com\" rel=\"preconnect\">\n<link crossorigin=\"\" href=\"https://fonts.gstatic.com\" rel=\"preconnect\">\n<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap\" rel=\"stylesheet\">\n<!-- Material Symbols -->\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">\n<!-- Tailwind CSS -->\n<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n<!-- Tailwind Config -->\n<script id=\"tailwind-config\">\n        tailwind.config = {\n            darkMode: \"class\",\n            theme: {\n                extend: {\n                    \"colors\": {\n                        \"on-surface\": \"#e2e2e6\",\n                        \"outline\": \"#859398\",\n                        \"tertiary\": \"#e2daff\",\n                        \"background\": \"#111317\",\n                        \"inverse-primary\": \"#00677e\",\n                        \"error-container\": \"#93000a\",\n                        \"tertiary-fixed\": \"#e6deff\",\n                        \"secondary\": \"#f5fff3\",\n                        \"on-secondary\": \"#003919\",\n                        \"on-primary-fixed-variant\": \"#004e5f\",\n                        \"surface-container-lowest\": \"#0c0e11\",\n                        \"error\": \"#ffb4ab\",\n                        \"surface-variant\": \"#333538\","
+          },
+          {
+            "findingId": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-config-raw.html:5",
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html",
+            "startLine": 1,
+            "endLine": 25,
+            "imports": [],
+            "declaration": null,
+            "relatedCalls": [],
+            "nearbyCode": "<!DOCTYPE html><html class=\"dark\" lang=\"en\"><head>\n<meta charset=\"utf-8\">\n<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\">\n<title>New Scan - ASSHS CORE</title>\n<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">\n<link href=\"https://fonts.googleapis.com\" rel=\"preconnect\">\n<link crossorigin=\"\" href=\"https://fonts.gstatic.com\" rel=\"preconnect\">\n<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap\" rel=\"stylesheet\">\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">\n<script id=\"tailwind-config\">\n        tailwind.config = {\n            darkMode: \"class\",\n            theme: {\n                extend: {\n                    \"colors\": {\n                        \"on-surface\": \"#e2e2e6\",\n                        \"outline\": \"#859398\",\n                        \"tertiary\": \"#e2daff\",\n                        \"background\": \"#111317\",\n                        \"inverse-primary\": \"#00677e\",\n                        \"error-container\": \"#93000a\",\n                        \"tertiary-fixed\": \"#e6deff\",\n                        \"secondary\": \"#f5fff3\",\n                        \"on-secondary\": \"#003919\","
+          },
+          {
+            "findingId": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-pipeline-raw.html:5",
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-pipeline-raw.html",
+            "startLine": 1,
+            "endLine": 25,
+            "imports": [],
+            "declaration": null,
+            "relatedCalls": [],
+            "nearbyCode": "<!DOCTYPE html><html class=\"dark\" lang=\"en\" style=\"\"><head>\n<meta charset=\"utf-8\">\n<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\">\n<title>SCAN IN PROGRESS - ASSHS CORE</title>\n<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap\" rel=\"stylesheet\">\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">\n<script id=\"tailwind-config\">\n        tailwind.config = {\n            darkMode: \"class\",\n            theme: {\n                extend: {\n                    colors: {\n                        \"on-surface\": \"#e2e2e6\",\n                        \"outline\": \"#859398\",\n                        \"tertiary\": \"#e2daff\",\n                        \"background\": \"#111317\",\n                        \"inverse-primary\": \"#00677e\",\n                        \"error-container\": \"#93000a\",\n                        \"tertiary-fixed\": \"#e6deff\",\n                        \"secondary\": \"#f5fff3\",\n                        \"on-secondary\": \"#003919\",\n                        \"on-primary-fixed-variant\": \"#004e5f\",\n                        \"surface-container-lowest\": \"#0c0e11\",\n                        \"error\": \"#ffb4ab\","
+          },
+          {
+            "findingId": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/scan-results-raw.html:5",
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html",
+            "startLine": 1,
+            "endLine": 25,
+            "imports": [],
+            "declaration": null,
+            "relatedCalls": [],
+            "nearbyCode": "<!DOCTYPE html><html class=\"dark\" lang=\"en\"><head>\n<meta charset=\"utf-8\">\n<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\">\n<title>ASSHS CORE - Scan Results</title>\n<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">\n<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap\" rel=\"stylesheet\">\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">\n<script id=\"tailwind-config\">\n    tailwind.config = {\n      darkMode: \"class\",\n      theme: {\n        extend: {\n          \"colors\": {\n                  \"on-surface\": \"#e2e2e6\",\n                  \"outline\": \"#859398\",\n                  \"tertiary\": \"#e2daff\",\n                  \"background\": \"#111317\",\n                  \"inverse-primary\": \"#00677e\",\n                  \"error-container\": \"#93000a\",\n                  \"tertiary-fixed\": \"#e6deff\",\n                  \"secondary\": \"#f5fff3\",\n                  \"on-secondary\": \"#003919\",\n                  \"on-primary-fixed-variant\": \"#004e5f\",\n                  \"surface-container-lowest\": \"#0c0e11\","
+          },
+          {
+            "findingId": "html.security.audit.missing-integrity.missing-integrity:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/stitch-patch-review-raw.html:14",
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\stitch-patch-review-raw.html",
+            "startLine": 1,
+            "endLine": 34,
+            "imports": [],
+            "declaration": null,
+            "relatedCalls": [],
+            "nearbyCode": "<!DOCTYPE html>\n\n<html class=\"dark\" lang=\"en\"><head>\n<meta charset=\"utf-8\"/>\n<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\"/>\n<title>SEC-OPS Patch Review</title>\n<!-- Fonts -->\n<link href=\"https://fonts.googleapis.com\" rel=\"preconnect\"/>\n<link crossorigin=\"\" href=\"https://fonts.gstatic.com\" rel=\"preconnect\"/>\n<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap\" rel=\"stylesheet\"/>\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>\n<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>\n<!-- Tailwind CSS -->\n<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n<!-- Tailwind Config from Guidance -->\n<script id=\"tailwind-config\">\n        tailwind.config = {\n            darkMode: \"class\",\n            theme: {\n                extend: {\n                    \"colors\": {\n                        \"on-primary\": \"#003642\",\n                        \"surface-tint\": \"#3cd7ff\",\n                        \"tertiary-fixed-dim\": \"#cabeff\",\n                        \"surface-container\": \"#0f1f3a\",\n                        \"inverse-primary\": \"#00677e\",\n                        \"on-error\": \"#690005\",\n                        \"surface-container-lowest\": \"#000e26\",\n                        \"primary-container\": \"#00d4ff\",\n                        \"primary-fixed\": \"#b4ebff\",\n                        \"primary\": \"#a8e8ff\",\n                        \"surface-dim\": \"#02132d\",\n                        \"on-tertiary-fixed\": \"#1c0062\",\n                        \"secondary-container\": \"#34ff8d\","
+          }
+        ]
+      },
+      {
+        "requestId": "req-general-hardening-1",
+        "category": "General Hardening",
+        "findings": [
+          {
+            "id": "javascript.lang.security.audit.spawn-shell-true.spawn-shell-true:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/lib/scan.ts:128",
+            "title": "Found '$SPAWN' with '{shell: true}'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use '{shell: false}' instead.",
+            "severity": "high",
+            "category": "General Hardening",
+            "file": "/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/lib/scan.ts",
+            "line": 128,
+            "message": "Found '$SPAWN' with '{shell: true}'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use '{shell: false}' instead.",
+            "codeSnippet": "Found '$SPAWN' with '{shell: true}'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use '{shell: false}' instead.",
+            "source": "semgrep",
+            "references": [
+              "https://owasp.org/Top10/A03_2021-Injection"
+            ]
+          }
+        ],
+        "context": [
+          {
+            "findingId": "javascript.lang.security.audit.spawn-shell-true.spawn-shell-true:/mnt/c/Users/CHITUKU/Documents/CODE/automated-software-security-hardening/lib/scan.ts:128",
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\lib\\scan.ts",
+            "startLine": 108,
+            "endLine": 148,
+            "imports": [
+              "import { spawn } from \"node:child_process\";",
+              "import fs from \"node:fs/promises\";",
+              "import os from \"node:os\";",
+              "import path from \"node:path\";"
+            ],
+            "declaration": "function runCommand(",
+            "relatedCalls": [
+              "resolve",
+              "replace",
+              "runCommand",
+              "test",
+              "spawn",
+              "map",
+              "replaceAll",
+              "join",
+              "createLineStreamHandler",
+              "on",
+              "toString"
+            ],
+            "nearbyCode": "  const resolvedTargetPath = normalizedInput\n    ? path.resolve(normalizedInput.replace(/\\//g, path.sep))\n    : workspaceRoot;\n\n  return resolvedTargetPath;\n}\n\nfunction runCommand(\n  command: string,\n  args: string[],\n  cwd: string,\n  hooks?: {\n    onStdoutLine?: (line: string) => void;\n    onStderrLine?: (line: string) => void;\n  }\n) {\n  return new Promise<{ exitCode: number; stdout: string; stderr: string }>((resolve) => {\n    const isWindowsBatchCommand = process.platform === \"win32\" && /\\.(bat|cmd)$/i.test(command);\n\n    const childProcess = isWindowsBatchCommand\n      ? spawn([\n          command,\n          ...args.map((a) => `\"${a.replaceAll('\"', '\\\\\"')}\"`),\n        ].join(\" \"), {\n          cwd,\n          shell: true,\n          windowsHide: true,\n        })\n      : spawn(command, args, {\n          cwd,\n          shell: false,\n          windowsHide: true,\n        });\n\n    let stdout = \"\";\n    let stderr = \"\";\n    const pushStdoutLine = createLineStreamHandler(hooks?.onStdoutLine);\n    const pushStderrLine = createLineStreamHandler(hooks?.onStderrLine);\n\n    childProcess.stdout?.on(\"data\", (chunk) => {\n      const text = chunk.toString();"
+          }
+        ]
+      }
+    ],
+    "patches": [
+      {
+        "id": "patch-html-security-audit-missing-integrity-missing-integrity-mnt-c-users-chituku-docu-557",
+        "requestId": "req-weak-cryptography-6",
+        "title": "Weak Cryptography: This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "category": "Weak Cryptography",
+        "severity": "medium",
+        "status": "Generated",
+        "confidence": 0.71,
+        "riskReductionEstimate": 0.16,
+        "affectedFiles": [
+          "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html"
+        ],
+        "explanation": "Replace legacy or weak cryptographic primitive.",
+        "operations": [
+          {
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html",
+            "operation": "replace",
+            "startLine": 13,
+            "endLine": 13,
+            "replacement": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n// SECURITY: Upgrade cryptographic primitives to approved algorithms.",
+            "reason": "Replace legacy or weak cryptographic primitive."
+          }
+        ],
+        "diffLines": [
+          {
+            "lineNo": 11,
+            "kind": "context",
+            "text": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">"
+          },
+          {
+            "lineNo": 12,
+            "kind": "context",
+            "text": "<!-- Tailwind CSS -->"
+          },
+          {
+            "lineNo": 13,
+            "kind": "context",
+            "text": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 14,
+            "kind": "context",
+            "text": "<!-- Tailwind Config -->"
+          },
+          {
+            "lineNo": 15,
+            "kind": "context",
+            "text": "<script id=\"tailwind-config\">"
+          },
+          {
+            "lineNo": 13,
+            "kind": "removed",
+            "text": "- <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 13,
+            "kind": "added",
+            "text": "+ <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 13,
+            "kind": "added",
+            "text": "+ // SECURITY: Upgrade cryptographic primitives to approved algorithms."
+          }
+        ]
+      },
+      {
+        "id": "patch-html-security-audit-missing-integrity-missing-integrity-mnt-c-users-chituku-docu-557",
+        "requestId": "req-weak-cryptography-6",
+        "title": "Weak Cryptography: This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "category": "Weak Cryptography",
+        "severity": "medium",
+        "status": "Generated",
+        "confidence": 0.71,
+        "riskReductionEstimate": 0.16,
+        "affectedFiles": [
+          "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html"
+        ],
+        "explanation": "Replace legacy or weak cryptographic primitive.",
+        "operations": [
+          {
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html",
+            "operation": "replace",
+            "startLine": 13,
+            "endLine": 13,
+            "replacement": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n// SECURITY: Upgrade cryptographic primitives to approved algorithms.",
+            "reason": "Replace legacy or weak cryptographic primitive."
+          }
+        ],
+        "diffLines": [
+          {
+            "lineNo": 11,
+            "kind": "context",
+            "text": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">"
+          },
+          {
+            "lineNo": 12,
+            "kind": "context",
+            "text": "<!-- Tailwind CSS -->"
+          },
+          {
+            "lineNo": 13,
+            "kind": "context",
+            "text": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 14,
+            "kind": "context",
+            "text": "<!-- Tailwind Config -->"
+          },
+          {
+            "lineNo": 15,
+            "kind": "context",
+            "text": "<script id=\"tailwind-config\">"
+          },
+          {
+            "lineNo": 13,
+            "kind": "removed",
+            "text": "- <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 13,
+            "kind": "added",
+            "text": "+ <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 13,
+            "kind": "added",
+            "text": "+ // SECURITY: Upgrade cryptographic primitives to approved algorithms."
+          }
+        ]
+      },
+      {
+        "id": "patch-html-security-audit-missing-integrity-missing-integrity-mnt-c-users-chituku-docu-549",
+        "requestId": "req-weak-cryptography-6",
+        "title": "Weak Cryptography: This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "category": "Weak Cryptography",
+        "severity": "medium",
+        "status": "Generated",
+        "confidence": 0.71,
+        "riskReductionEstimate": 0.16,
+        "affectedFiles": [
+          "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html"
+        ],
+        "explanation": "Replace legacy or weak cryptographic primitive.",
+        "operations": [
+          {
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html",
+            "operation": "replace",
+            "startLine": 5,
+            "endLine": 5,
+            "replacement": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n// SECURITY: Upgrade cryptographic primitives to approved algorithms.",
+            "reason": "Replace legacy or weak cryptographic primitive."
+          }
+        ],
+        "diffLines": [
+          {
+            "lineNo": 3,
+            "kind": "context",
+            "text": "<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\">"
+          },
+          {
+            "lineNo": 4,
+            "kind": "context",
+            "text": "<title>New Scan - ASSHS CORE</title>"
+          },
+          {
+            "lineNo": 5,
+            "kind": "context",
+            "text": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 6,
+            "kind": "context",
+            "text": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">"
+          },
+          {
+            "lineNo": 7,
+            "kind": "context",
+            "text": "<link href=\"https://fonts.googleapis.com\" rel=\"preconnect\">"
+          },
+          {
+            "lineNo": 5,
+            "kind": "removed",
+            "text": "- <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 5,
+            "kind": "added",
+            "text": "+ <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 5,
+            "kind": "added",
+            "text": "+ // SECURITY: Upgrade cryptographic primitives to approved algorithms."
+          }
+        ]
+      },
+      {
+        "id": "patch-html-security-audit-missing-integrity-missing-integrity-mnt-c-users-chituku-docu-549",
+        "requestId": "req-weak-cryptography-6",
+        "title": "Weak Cryptography: This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "category": "Weak Cryptography",
+        "severity": "medium",
+        "status": "Generated",
+        "confidence": 0.71,
+        "riskReductionEstimate": 0.16,
+        "affectedFiles": [
+          "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-pipeline-raw.html"
+        ],
+        "explanation": "Replace legacy or weak cryptographic primitive.",
+        "operations": [
+          {
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-pipeline-raw.html",
+            "operation": "replace",
+            "startLine": 5,
+            "endLine": 5,
+            "replacement": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n// SECURITY: Upgrade cryptographic primitives to approved algorithms.",
+            "reason": "Replace legacy or weak cryptographic primitive."
+          }
+        ],
+        "diffLines": [
+          {
+            "lineNo": 3,
+            "kind": "context",
+            "text": "<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\">"
+          },
+          {
+            "lineNo": 4,
+            "kind": "context",
+            "text": "<title>SCAN IN PROGRESS - ASSHS CORE</title>"
+          },
+          {
+            "lineNo": 5,
+            "kind": "context",
+            "text": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 6,
+            "kind": "context",
+            "text": "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap\" rel=\"stylesheet\">"
+          },
+          {
+            "lineNo": 7,
+            "kind": "context",
+            "text": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">"
+          },
+          {
+            "lineNo": 5,
+            "kind": "removed",
+            "text": "- <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 5,
+            "kind": "added",
+            "text": "+ <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 5,
+            "kind": "added",
+            "text": "+ // SECURITY: Upgrade cryptographic primitives to approved algorithms."
+          }
+        ]
+      },
+      {
+        "id": "patch-html-security-audit-missing-integrity-missing-integrity-mnt-c-users-chituku-docu-549",
+        "requestId": "req-weak-cryptography-6",
+        "title": "Weak Cryptography: This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "category": "Weak Cryptography",
+        "severity": "medium",
+        "status": "Generated",
+        "confidence": 0.71,
+        "riskReductionEstimate": 0.16,
+        "affectedFiles": [
+          "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html"
+        ],
+        "explanation": "Replace legacy or weak cryptographic primitive.",
+        "operations": [
+          {
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html",
+            "operation": "replace",
+            "startLine": 5,
+            "endLine": 5,
+            "replacement": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n// SECURITY: Upgrade cryptographic primitives to approved algorithms.",
+            "reason": "Replace legacy or weak cryptographic primitive."
+          }
+        ],
+        "diffLines": [
+          {
+            "lineNo": 3,
+            "kind": "context",
+            "text": "<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\">"
+          },
+          {
+            "lineNo": 4,
+            "kind": "context",
+            "text": "<title>ASSHS CORE - Scan Results</title>"
+          },
+          {
+            "lineNo": 5,
+            "kind": "context",
+            "text": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 6,
+            "kind": "context",
+            "text": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">"
+          },
+          {
+            "lineNo": 7,
+            "kind": "context",
+            "text": "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap\" rel=\"stylesheet\">"
+          },
+          {
+            "lineNo": 5,
+            "kind": "removed",
+            "text": "- <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 5,
+            "kind": "added",
+            "text": "+ <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 5,
+            "kind": "added",
+            "text": "+ // SECURITY: Upgrade cryptographic primitives to approved algorithms."
+          }
+        ]
+      },
+      {
+        "id": "patch-html-security-audit-missing-integrity-missing-integrity-mnt-c-users-chituku-docu-558",
+        "requestId": "req-weak-cryptography-6",
+        "title": "Weak Cryptography: This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files.",
+        "category": "Weak Cryptography",
+        "severity": "medium",
+        "status": "Generated",
+        "confidence": 0.71,
+        "riskReductionEstimate": 0.16,
+        "affectedFiles": [
+          "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\stitch-patch-review-raw.html"
+        ],
+        "explanation": "Replace legacy or weak cryptographic primitive.",
+        "operations": [
+          {
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\stitch-patch-review-raw.html",
+            "operation": "replace",
+            "startLine": 14,
+            "endLine": 14,
+            "replacement": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>\n// SECURITY: Upgrade cryptographic primitives to approved algorithms.",
+            "reason": "Replace legacy or weak cryptographic primitive."
+          }
+        ],
+        "diffLines": [
+          {
+            "lineNo": 12,
+            "kind": "context",
+            "text": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>"
+          },
+          {
+            "lineNo": 13,
+            "kind": "context",
+            "text": "<!-- Tailwind CSS -->"
+          },
+          {
+            "lineNo": 14,
+            "kind": "context",
+            "text": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 15,
+            "kind": "context",
+            "text": "<!-- Tailwind Config from Guidance -->"
+          },
+          {
+            "lineNo": 16,
+            "kind": "context",
+            "text": "<script id=\"tailwind-config\">"
+          },
+          {
+            "lineNo": 14,
+            "kind": "removed",
+            "text": "- <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 14,
+            "kind": "added",
+            "text": "+ <script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>"
+          },
+          {
+            "lineNo": 14,
+            "kind": "added",
+            "text": "+ // SECURITY: Upgrade cryptographic primitives to approved algorithms."
+          }
+        ]
+      },
+      {
+        "id": "patch-javascript-lang-security-audit-spawn-shell-true-spawn-shell-true-mnt-c-users-chi-404",
+        "requestId": "req-general-hardening-1",
+        "title": "General Hardening: Found '$SPAWN' with '{shell: true}'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use '{shell: false}' instead.",
+        "category": "General Hardening",
+        "severity": "high",
+        "status": "Generated",
+        "confidence": 0.82,
+        "riskReductionEstimate": 0.26,
+        "affectedFiles": [
+          "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\lib\\scan.ts"
+        ],
+        "explanation": "General hardening fallback patch.",
+        "operations": [
+          {
+            "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\lib\\scan.ts",
+            "operation": "insert",
+            "startLine": 128,
+            "endLine": 128,
+            "replacement": "// SECURITY: apply remediation for this finding and add regression tests.",
+            "reason": "General hardening fallback patch."
+          }
+        ],
+        "diffLines": [
+          {
+            "lineNo": 126,
+            "kind": "context",
+            "text": ""
+          },
+          {
+            "lineNo": 127,
+            "kind": "context",
+            "text": "    const childProcess = isWindowsBatchCommand"
+          },
+          {
+            "lineNo": 128,
+            "kind": "context",
+            "text": "      ? spawn(["
+          },
+          {
+            "lineNo": 129,
+            "kind": "context",
+            "text": "          command,"
+          },
+          {
+            "lineNo": 130,
+            "kind": "context",
+            "text": "          ...args.map((a) => `\"${a.replaceAll('\"', '\\\\\"')}\"`),"
+          },
+          {
+            "lineNo": 128,
+            "kind": "added",
+            "text": "+ // SECURITY: apply remediation for this finding and add regression tests."
+          }
+        ]
+      }
+    ],
+    "validationErrors": [],
+    "logs": [
+      "Generating structured patches for Weak Cryptography (6 findings).",
+      "Generating structured patches for General Hardening (1 findings)."
+    ]
+  }
+}

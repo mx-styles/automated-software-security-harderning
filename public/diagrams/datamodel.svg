@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 540" width="950" height="540">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a0e1a"/><stop offset="100%" stop-color="#141a2e"/></linearGradient>
+<rect width="950" height="540" fill="url(#bg)"/>
+<text x="475" y="28" font-size="17" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">DATA MODEL / PERSISTENCE DIAGRAM</text>
+<text x="475" y="48" font-size="11" fill="#a0b0c0" text-anchor="middle" font-family="monospace" font-weight="normal">Schema-less JSON file storage under project's .hardening/ directory</text>
+<rect x="30" y="80" width="890" height="430" rx="10" ry="10" fill="#0d1b2a" stroke="#00d4ff" stroke-width="2" opacity="1.0"/>
+<text x="475" y="105" font-size="14" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">.hardening/  (Project Root Directory)</text>
+<rect x="55" y="135" width="400" height="155" rx="6" ry="6" fill="#141a2e" stroke="#00ff88" stroke-width="1.5" opacity="1.0"/>
+<text x="255" y="162" font-size="13" fill="#00ff88" text-anchor="middle" font-family="monospace" font-weight="bold">scan-cache/</text>
+<line x1="80" y1="172" x2="430" y2="172" stroke="#306040" stroke-width="1"/>
+<text x="75" y="190" font-size="9" fill="#a0d0a0" text-anchor="start" font-family="monospace" font-weight="normal">📄 latest.json — Most recent scan result (full)</text>
+<text x="75" y="208" font-size="9" fill="#a0d0a0" text-anchor="start" font-family="monospace" font-weight="normal">📄 {project-name}.json — Scan result by project</text>
+<text x="75" y="226" font-size="9" fill="#a0d0a0" text-anchor="start" font-family="monospace" font-weight="normal">📄 manual-scan-result.json — Manual execution</text>
+<text x="75" y="244" font-size="9" fill="#a0d0a0" text-anchor="start" font-family="monospace" font-weight="normal">📄 package.json.json — NPM dependency audit</text>
+<text x="75" y="262" font-size="8.5" fill="#b0e0b0" text-anchor="start" font-family="monospace" font-weight="normal">📁 Summary: Stores all raw Semgrep + Dep-Check outputs</text>
+<rect x="485" y="135" width="430" height="155" rx="6" ry="6" fill="#141a2e" stroke="#a78bfa" stroke-width="1.5" opacity="1.0"/>
+<text x="700" y="162" font-size="13" fill="#a78bfa" text-anchor="middle" font-family="monospace" font-weight="bold">patch-queue/</text>
+<line x1="510" y1="172" x2="890" y2="172" stroke="#504070" stroke-width="1"/>
+<text x="505" y="190" font-size="9" fill="#c0b0e0" text-anchor="start" font-family="monospace" font-weight="normal">📄 latest.json — Current patch queue</text>
+<text x="505" y="208" font-size="9" fill="#c0b0e0" text-anchor="start" font-family="monospace" font-weight="normal">📄 queue-{timestamp}.json — Historical queues</text>
+<text x="505" y="226" font-size="9" fill="#c0b0e0" text-anchor="start" font-family="monospace" font-weight="normal">📄 generated-from-cache.json — CI reprocess</text>
+<text x="505" y="244" font-size="9" fill="#c0b0e0" text-anchor="start" font-family="monospace" font-weight="normal">📄 api-response.json — Raw AI provider output</text>
+<text x="505" y="262" font-size="8.5" fill="#d0c0f0" text-anchor="start" font-family="monospace" font-weight="normal">📁 Summary: Patch operations, diffs, status tracker</text>
+<rect x="55" y="315" width="400" height="155" rx="6" ry="6" fill="#141a2e" stroke="#f472b6" stroke-width="1.5" opacity="1.0"/>
+<text x="255" y="342" font-size="13" fill="#f472b6" text-anchor="middle" font-family="monospace" font-weight="bold">backup/  (Created dynamically at patch time)</text>
+<line x1="80" y1="352" x2="430" y2="352" stroke="#603040" stroke-width="1"/>
+<text x="75" y="370" font-size="9" fill="#d0a0b0" text-anchor="start" font-family="monospace" font-weight="normal">📂 {timestamp}/ — Backup batch directory</text>
+<text x="75" y="388" font-size="9" fill="#d0a0b0" text-anchor="start" font-family="monospace" font-weight="normal">📄     src/file1.ts — Original pre-patch copy</text>
+<text x="75" y="406" font-size="9" fill="#d0a0b0" text-anchor="start" font-family="monospace" font-weight="normal">📄     lib/file2.ts — Original pre-patch copy</text>
+<text x="75" y="424" font-size="9" fill="#d0a0b0" text-anchor="start" font-family="monospace" font-weight="normal">📄     app/page.tsx — Original pre-patch copy</text>
+<text x="75" y="442" font-size="8.5" fill="#e0b0c0" text-anchor="start" font-family="monospace" font-weight="normal">📄 Summary: Full file-level copy for rollback</text>
+<rect x="485" y="315" width="430" height="155" rx="6" ry="6" fill="#141a2e" stroke="#ffd700" stroke-width="1.5" opacity="1.0"/>
+<text x="700" y="342" font-size="13" fill="#ffd700" text-anchor="middle" font-family="monospace" font-weight="bold">JSON SCHEMA (latest.json)</text>
+<line x1="510" y1="352" x2="890" y2="352" stroke="#605030" stroke-width="1"/>
+<text x="505" y="370.0" font-size="7.5" fill="#d0c060" text-anchor="start" font-family="monospace" font-weight="normal">{</text>
+<text x="505" y="381.5" font-size="7.5" fill="#d0c060" text-anchor="start" font-family="monospace" font-weight="normal">  "queueId": "queue-{timestamp}",</text>
+<text x="505" y="393.0" font-size="7.5" fill="#d0c060" text-anchor="start" font-family="monospace" font-weight="normal">  "targetPath": "/project/path",</text>
+<text x="505" y="404.5" font-size="7.5" fill="#d0c060" text-anchor="start" font-family="monospace" font-weight="normal">  "groups": [ { "category": "Weak Crypto",</text>
+<text x="505" y="416.0" font-size="7.5" fill="#d0c060" text-anchor="start" font-family="monospace" font-weight="normal">      "findings": [ {...} ] } ],</text>
+<text x="505" y="427.5" font-size="7.5" fill="#d0c060" text-anchor="start" font-family="monospace" font-weight="normal">  "patches": [ { "id": "patch-...",</text>
+<text x="505" y="439.0" font-size="7.5" fill="#d0c060" text-anchor="start" font-family="monospace" font-weight="normal">      "operations": [ {...} ] } ],</text>
+<text x="505" y="450.5" font-size="7.5" fill="#d0c060" text-anchor="start" font-family="monospace" font-weight="normal">  "validationErrors": []</text>
+<text x="505" y="462.0" font-size="7.5" fill="#d0c060" text-anchor="start" font-family="monospace" font-weight="normal">}</text>
+</defs>
+</svg>

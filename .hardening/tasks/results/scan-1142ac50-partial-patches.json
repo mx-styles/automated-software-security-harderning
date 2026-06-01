@@ -1,0 +1,316 @@
+[
+  {
+    "id": "patch-002",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity attribute to external script tag",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.6,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html"
+    ],
+    "explanation": "The script from tailwindcss.com is loaded without an integrity attribute, allowing an attacker to modify the resource and cause XSS. Adding the integrity attribute with a cryptographic hash ensures the browser verifies the resource's integrity. The crossorigin attribute is also required for CORS.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-REPLACE_WITH_ACTUAL_HASH\" crossorigin=\"anonymous\"></script>",
+        "reason": "Adding integrity and crossorigin attributes to mitigate risk of manipulated external resources. Note: The hash must be computed from the actual file content."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-REPLACE_WITH_ACTUAL_HASH\" crossorigin=\"anonymous\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 13
+  },
+  {
+    "id": "patch-005",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity attribute to external script tag",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.8,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html"
+    ],
+    "explanation": "The script tag loading Tailwind CSS from a CDN lacks an 'integrity' attribute, which allows an attacker to modify the externally hosted resource and potentially execute XSS attacks. Adding the 'integrity' attribute with a valid cryptographic hash ensures the browser verifies the resource integrity. The correct hash must be obtained from the CDN provider or computed by hashing the resource with SHA-384.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-REPLACE_WITH_ACTUAL_HASH\"></script>",
+        "reason": "Added 'integrity' attribute to enforce subresource integrity for the externally hosted script."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-REPLACE_WITH_ACTUAL_HASH\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 5
+  },
+  {
+    "id": "patch-003",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity attribute to external script",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.7,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html"
+    ],
+    "explanation": "Added the 'integrity' attribute to the external script tag. This allows the browser to verify that the resource from the CDN has not been tampered with. The hash value must be computed from the actual resource content. If the hash does not match, the browser will block the script, preventing XSS attacks.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\"></script>",
+        "reason": "Add SRI integrity attribute to the script element to prevent unauthorized modifications of the externally hosted resource."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 5
+  },
+  {
+    "id": "patch-006",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity attribute to external script",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.95,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\stitch-patch-review-raw.html"
+    ],
+    "explanation": "The script tag loading Tailwind CSS from a CDN is missing an integrity attribute. If the resource is compromised, an attacker could inject malicious code. Adding the integrity attribute with a cryptographic hash ensures the browser verifies the resource integrity. The hash must be computed from the actual file content. Also added crossorigin=\"anonymous\" per best practices.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\stitch-patch-review-raw.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-REPLACE_WITH_ACTUAL_HASH\" crossorigin=\"anonymous\"></script>",
+        "reason": "Added integrity and crossorigin attributes to enforce subresource integrity."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\stitch-patch-review-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-REPLACE_WITH_ACTUAL_HASH\" crossorigin=\"anonymous\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 14
+  },
+  {
+    "id": "patch-004",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity and crossorigin attributes to external resources",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.85,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-pipeline-raw.html"
+    ],
+    "explanation": "Added the 'integrity' and 'crossorigin' attributes to all external script and stylesheet tags to enable Subresource Integrity (SRI) checks. This ensures the browser verifies that fetched resources match an expected cryptographic hash, preventing XSS and other attacks if the CDN is compromised. The actual SHA-384 hash must be generated from the specific file version and inserted in place of '[REPLACE_WITH_ACTUAL_HASH]'. The 'crossorigin' attribute is required for CORS-enabled integrity checks.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-pipeline-raw.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-[REPLACE_WITH_ACTUAL_HASH]\" crossorigin=\"anonymous\"></script>",
+        "reason": "Add integrity and crossorigin attributes to enable SRI for the Tailwind CSS script."
+      },
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-pipeline-raw.html",
+        "operation": "replace",
+        "oldString": "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap\" rel=\"stylesheet\">",
+        "newString": "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap\" integrity=\"sha384-[REPLACE_WITH_ACTUAL_HASH]\" crossorigin=\"anonymous\" rel=\"stylesheet\">",
+        "reason": "Add integrity and crossorigin attributes to enable SRI for the Google Fonts stylesheet."
+      },
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-pipeline-raw.html",
+        "operation": "replace",
+        "oldString": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">",
+        "newString": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" integrity=\"sha384-[REPLACE_WITH_ACTUAL_HASH]\" crossorigin=\"anonymous\" rel=\"stylesheet\">",
+        "reason": "Add integrity and crossorigin attributes to enable SRI for the Material Symbols stylesheet."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-pipeline-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-[REPLACE_WITH_ACTUAL_HASH]\" crossorigin=\"anonymous\"></script>"
+            }
+          }
+        ]
+      },
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-pipeline-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap\" rel=\"stylesheet\">",
+              "new": "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap\" integrity=\"sha384-[REPLACE_WITH_ACTUAL_HASH]\" crossorigin=\"anonymous\" rel=\"stylesheet\">"
+            }
+          }
+        ]
+      },
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-pipeline-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">",
+              "new": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" integrity=\"sha384-[REPLACE_WITH_ACTUAL_HASH]\" crossorigin=\"anonymous\" rel=\"stylesheet\">"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 5
+  },
+  {
+    "id": "patch-001",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add Subresource Integrity attributes to external resources",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.7,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html"
+    ],
+    "explanation": "Added crossorigin and integrity attributes to externally hosted stylesheets and script to enable Subresource Integrity (SRI). This ensures the browser verifies that the fetched resource matches a known cryptographic hash, preventing XSS attacks from compromised CDNs. The placeholder hash must be replaced with the actual SHA-256 hash computed from the resource's content.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html",
+        "operation": "replace",
+        "oldString": "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap\" rel=\"stylesheet\">",
+        "newString": "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap\" rel=\"stylesheet\" crossorigin=\"anonymous\" integrity=\"sha256-0000000000000000000000000000000000000000000000000000=\">",
+        "reason": "Add SRI to Google Fonts stylesheet."
+      },
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html",
+        "operation": "replace",
+        "oldString": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">",
+        "newString": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\" crossorigin=\"anonymous\" integrity=\"sha256-0000000000000000000000000000000000000000000000000000=\">",
+        "reason": "Add SRI to Material Symbols stylesheet (appears twice)."
+      },
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" crossorigin=\"anonymous\" integrity=\"sha256-0000000000000000000000000000000000000000000000000000=\"></script>",
+        "reason": "Add SRI to Tailwind CSS script."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap\" rel=\"stylesheet\">",
+              "new": "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap\" rel=\"stylesheet\" crossorigin=\"anonymous\" integrity=\"sha256-0000000000000000000000000000000000000000000000000000=\">"
+            }
+          }
+        ]
+      },
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">",
+              "new": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\" crossorigin=\"anonymous\" integrity=\"sha256-0000000000000000000000000000000000000000000000000000=\">"
+            }
+          }
+        ]
+      },
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" crossorigin=\"anonymous\" integrity=\"sha256-0000000000000000000000000000000000000000000000000000=\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 13
+  }
+]

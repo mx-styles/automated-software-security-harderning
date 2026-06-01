@@ -1,0 +1,44 @@
+{
+  "taskId": "scan-567d97da",
+  "taskType": "scan",
+  "status": "cancelled",
+  "createdAt": "2026-05-28T00:26:32.935Z",
+  "updatedAt": "2026-05-28T00:27:54.297Z",
+  "completedAt": "2026-05-28T00:27:54.292Z",
+  "error": null,
+  "projectPath": null,
+  "scanResultPath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\.hardening\\tasks\\results\\scan-567d97da-scan-result.json",
+  "patchQueueId": null,
+  "events": [
+    {
+      "type": "created",
+      "timestamp": "2026-05-28T00:26:32.935Z",
+      "data": {
+        "path": "C:/Users/CHITUKU/Documents/CODE/Damn_Vulnerable_C_Program/linux",
+        "codeChecks": "true",
+        "dependencyChecks": "true"
+      }
+    },
+    {
+      "type": "started",
+      "timestamp": "2026-05-28T00:26:33.003Z"
+    },
+    {
+      "type": "completed",
+      "timestamp": "2026-05-28T00:27:10.466Z"
+    },
+    {
+      "type": "started",
+      "timestamp": "2026-05-28T00:27:10.649Z"
+    },
+    {
+      "type": "cancelled",
+      "timestamp": "2026-05-28T00:27:54.297Z"
+    }
+  ],
+  "metadata": {
+    "path": "C:/Users/CHITUKU/Documents/CODE/Damn_Vulnerable_C_Program/linux",
+    "codeChecks": "true",
+    "dependencyChecks": "true"
+  }
+}

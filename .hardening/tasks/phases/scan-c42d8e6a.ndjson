@@ -1,0 +1,6 @@
+{"phase":"loading","timestamp":"2026-05-28T08:37:23.947Z","progress":100,"detail":"Source code loaded"}
+{"phase":"code-scan","timestamp":"2026-05-28T08:37:23.947Z","progress":10,"detail":"Running semgrep analysis"}
+{"phase":"code-scan","timestamp":"2026-05-28T08:39:29.417Z","progress":100,"detail":"Code scan complete"}
+{"phase":"dependency-check","timestamp":"2026-05-28T08:39:29.418Z","progress":10,"detail":"Running dependency analysis"}
+{"phase":"dependency-check","timestamp":"2026-05-28T08:40:52.179Z","progress":100,"detail":"Dependency check complete"}
+{"phase":"ai-analysis","timestamp":"2026-05-28T08:40:52.290Z","progress":70,"detail":"Preparing findings for patch generation"}

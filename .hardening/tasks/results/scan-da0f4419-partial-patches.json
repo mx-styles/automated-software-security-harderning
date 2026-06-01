@@ -1,0 +1,119 @@
+[
+  {
+    "id": "patch-005",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity attribute to external script tag",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.8,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html"
+    ],
+    "explanation": "The script tag loading from cdn.tailwindcss.com is missing an integrity attribute. This allows the browser to verify that the file hasn't been tampered with. Without it, an attacker could modify the CDN resource to inject malicious code (XSS). Adding the integrity attribute with the correct base64-encoded cryptographic hash of the resource ensures only the expected file is executed. Note: The actual SHA-256 hash must be computed from the file served by the URL and replaced in the placeholder.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha256-<computed_hash>\"></script>",
+        "reason": "Added integrity attribute with placeholder hash; compute and replace with actual SHA-256 hash of the resource."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-results-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha256-<computed_hash>\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 5
+  },
+  {
+    "id": "patch-003",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add Subresource Integrity (SRI) to external script",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.7,
+    "riskReductionEstimate": 0.4,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html"
+    ],
+    "explanation": "The script from cdn.tailwindcss.com is loaded without an integrity attribute, allowing an attacker who can compromise the CDN to inject malicious code. Adding the integrity attribute with the correct cryptographic hash ensures the browser only executes the resource if it matches the expected hash. The crossorigin attribute is also required for SRI. Note: The integrity hash must be computed from the actual file content. Use a tool like openssl or the browser's built-in SRI hash generator to compute the base64-encoded SHA-384 hash of the resource and replace the placeholder.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html",
+        "operation": "replace",
+        "oldString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+        "newString": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-<COMPUTE_HASH>\" crossorigin=\"anonymous\"></script>",
+        "reason": "Added integrity and crossorigin attributes to enforce Subresource Integrity for the externally hosted script."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\scan-config-raw.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\"></script>",
+              "new": "<script src=\"https://cdn.tailwindcss.com?plugins=forms,container-queries\" integrity=\"sha384-<COMPUTE_HASH>\" crossorigin=\"anonymous\"></script>"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 5
+  },
+  {
+    "id": "patch-002",
+    "requestId": "req-weak-cryptography-6",
+    "title": "Add integrity attribute to external stylesheet link",
+    "category": "Weak Cryptography",
+    "severity": "medium",
+    "status": "Generated",
+    "confidence": 0.7,
+    "riskReductionEstimate": 0.8,
+    "affectedFiles": [
+      "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html"
+    ],
+    "explanation": "The link tag on line 13 loads an external stylesheet without an integrity attribute, allowing potential CDN compromise. Adding `integrity` with a cryptographic hash (obtained from the resource) ensures the browser validates the file has not been tampered with.",
+    "operations": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html",
+        "operation": "replace",
+        "oldString": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">",
+        "newString": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\" integrity=\"sha384-PLACEHOLDER_REPLACE_WITH_ACTUAL_HASH\">",
+        "reason": "Adds the `integrity` attribute. Replace the placeholder with the actual SHA-384 hash (generated from the resource content) for correct protection."
+      }
+    ],
+    "jsonPatches": [
+      {
+        "file": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\dashboard.html",
+        "patches": [
+          {
+            "op": "replace",
+            "path": "/content",
+            "value": {
+              "old": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\">",
+              "new": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\" integrity=\"sha384-PLACEHOLDER_REPLACE_WITH_ACTUAL_HASH\">"
+            }
+          }
+        ]
+      }
+    ],
+    "lineHint": 13
+  }
+]

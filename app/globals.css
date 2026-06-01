@@ -1,26 +1,160 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1");
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-surface: #111317;
+  --color-surface-dim: #111317;
+  --color-surface-bright: #37393d;
+  --color-surface-container-lowest: #0c0e11;
+  --color-surface-container-low: #1a1c1f;
+  --color-surface-container: #1e2023;
+  --color-surface-container-high: #282a2d;
+  --color-surface-container-highest: #333538;
+  --color-on-surface: #e2e2e6;
+  --color-on-surface-variant: #bbc9cf;
+  --color-primary: #a8e8ff;
+  --color-primary-container: #00d4ff;
+  --color-primary-fixed: #b4ebff;
+  --color-primary-fixed-dim: #3cd7ff;
+  --color-on-primary: #003642;
+  --color-on-primary-container: #00586b;
+  --color-secondary: #f5fff3;
+  --color-secondary-container: #34ff8d;
+  --color-secondary-fixed: #60ff99;
+  --color-secondary-fixed-dim: #00e479;
+  --color-on-secondary: #003919;
+  --color-on-secondary-container: #007239;
+  --color-tertiary: #e2daff;
+  --color-tertiary-container: #c7baff;
+  --color-on-tertiary: #32009a;
+  --color-on-tertiary-container: #5229d1;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+  --color-outline: #859398;
+  --color-outline-variant: #3c494e;
+  --color-background: #111317;
+  --color-on-background: #e2e2e6;
+
+  --font-display-lg: "IBM Plex Mono";
+  --font-display-md: "IBM Plex Mono";
+  --font-headline-sm: "IBM Plex Mono";
+  --font-body-lg: "IBM Plex Sans";
+  --font-body-md: "IBM Plex Sans";
+  --font-data-mono: "JetBrains Mono";
+  --font-label-caps: "JetBrains Mono";
+
+  --spacing-unit: 4px;
+  --spacing-container-margin: 24px;
+  --spacing-gutter: 16px;
+  --spacing-panel-padding: 12px;
+  --spacing-stack-tight: 4px;
+  --spacing-stack-default: 12px;
+  --spacing-stack-loose: 24px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Terminal Scanlines Overlay */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 2px,
+    rgba(255, 255, 255, 0.02) 2px,
+    rgba(255, 255, 255, 0.02) 4px
+  );
+  pointer-events: none;
+  z-index: 9999;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Custom scrollbar for terminal feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(17, 19, 23);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(60, 73, 78);
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(133, 147, 152);
+}
+
+/* Pulse border animation */
+.pulse-cyan {
+  animation: pulse-border 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-border {
+  0%,
+  100% {
+    border-color: rgba(168, 232, 255, 1);
+    box-shadow: inset 0 0 8px rgba(168, 232, 255, 0.3);
+  }
+  50% {
+    border-color: rgba(168, 232, 255, 0.3);
+    box-shadow: inset 0 0 0px rgba(168, 232, 255, 0);
   }
 }
 
+/* Ping pong animation for header */
+@keyframes ping-pong {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(100vw - 100%));
+  }
+}
+
+.animate-ping-pong {
+  display: inline-block;
+  white-space: nowrap;
+  animation: ping-pong 8s linear infinite alternate;
+  text-shadow: 0 0 8px rgb(168, 232, 255), 0 0 16px rgb(168, 232, 255);
+}
+
+html {
+  height: 100%;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: rgb(17, 19, 23);
+  color: rgb(226, 226, 230);
+  font-family: "IBM Plex Sans", sans-serif;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Material Symbols Styling */
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 1.5rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 48;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "liga";
 }

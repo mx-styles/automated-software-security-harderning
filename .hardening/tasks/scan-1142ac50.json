@@ -1,0 +1,42 @@
+{
+  "taskId": "scan-1142ac50",
+  "taskType": "scan",
+  "status": "completed",
+  "createdAt": "2026-05-28T09:44:08.606Z",
+  "updatedAt": "2026-05-28T09:48:31.342Z",
+  "completedAt": "2026-05-28T09:48:31.332Z",
+  "error": null,
+  "projectPath": null,
+  "scanResultPath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\.hardening\\tasks\\results\\scan-1142ac50-scan-result.json",
+  "patchQueueId": null,
+  "events": [
+    {
+      "type": "created",
+      "timestamp": "2026-05-28T09:44:08.606Z",
+      "data": {
+        "codeChecks": "true",
+        "dependencyChecks": "true"
+      }
+    },
+    {
+      "type": "started",
+      "timestamp": "2026-05-28T09:44:08.915Z"
+    },
+    {
+      "type": "completed",
+      "timestamp": "2026-05-28T09:47:30.358Z"
+    },
+    {
+      "type": "started",
+      "timestamp": "2026-05-28T09:47:31.042Z"
+    },
+    {
+      "type": "completed",
+      "timestamp": "2026-05-28T09:48:31.342Z"
+    }
+  ],
+  "metadata": {
+    "codeChecks": "true",
+    "dependencyChecks": "true"
+  }
+}

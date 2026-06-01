@@ -1,0 +1,14 @@
+{"phase":"loading","timestamp":"2026-05-28T09:44:08.803Z","progress":100,"detail":"Source code loaded"}
+{"phase":"code-scan","timestamp":"2026-05-28T09:44:08.811Z","progress":10,"detail":"Running semgrep analysis"}
+{"phase":"code-scan","timestamp":"2026-05-28T09:46:07.714Z","progress":100,"detail":"Code scan complete"}
+{"phase":"dependency-check","timestamp":"2026-05-28T09:46:07.716Z","progress":10,"detail":"Running dependency analysis"}
+{"phase":"dependency-check","timestamp":"2026-05-28T09:47:30.239Z","progress":100,"detail":"Dependency check complete"}
+{"phase":"ai-analysis","timestamp":"2026-05-28T09:47:30.350Z","progress":70,"detail":"Preparing findings for patch generation"}
+{"phase":"ai-analysis","timestamp":"2026-05-28T09:47:30.957Z","progress":70,"detail":"Normalizing findings and extracting context"}
+{"phase":"patch-engine","timestamp":"2026-05-28T09:47:59.924Z","progress":15,"detail":"Generated 1 patches"}
+{"phase":"patch-engine","timestamp":"2026-05-28T09:48:01.125Z","progress":30,"detail":"Generated 2 patches"}
+{"phase":"patch-engine","timestamp":"2026-05-28T09:48:10.456Z","progress":45,"detail":"Generated 3 patches"}
+{"phase":"patch-engine","timestamp":"2026-05-28T09:48:18.629Z","progress":60,"detail":"Generated 4 patches"}
+{"phase":"patch-engine","timestamp":"2026-05-28T09:48:21.090Z","progress":75,"detail":"Generated 5 patches"}
+{"phase":"patch-engine","timestamp":"2026-05-28T09:48:27.137Z","progress":90,"detail":"Generated 6 patches"}
+{"phase":"verification","timestamp":"2026-05-28T09:48:31.336Z","progress":100,"detail":"Validated 6 patches"}

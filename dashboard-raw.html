@@ -1,0 +1,442 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ASSHS Dashboard</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#e2e2e6",
+                        "outline": "#859398",
+                        "tertiary": "#e2daff",
+                        "background": "#111317",
+                        "inverse-primary": "#00677e",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#e6deff",
+                        "secondary": "#f5fff3",
+                        "on-secondary": "#003919",
+                        "on-primary-fixed-variant": "#004e5f",
+                        "surface-container-lowest": "#0c0e11",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#333538",
+                        "surface-dim": "#111317",
+                        "secondary-container": "#34ff8d",
+                        "on-tertiary-fixed-variant": "#4918c8",
+                        "on-primary-fixed": "#001f27",
+                        "primary": "#a8e8ff",
+                        "tertiary-fixed-dim": "#cabeff",
+                        "on-secondary-container": "#007239",
+                        "primary-fixed": "#b4ebff",
+                        "tertiary-container": "#c7baff",
+                        "surface-container": "#1e2023",
+                        "on-primary": "#003642",
+                        "surface-container-high": "#282a2d",
+                        "surface-tint": "#3cd7ff",
+                        "on-surface-variant": "#bbc9cf",
+                        "on-tertiary": "#32009a",
+                        "surface-bright": "#37393d",
+                        "on-tertiary-container": "#5229d1",
+                        "on-secondary-fixed": "#00210c",
+                        "on-secondary-fixed-variant": "#005228",
+                        "surface": "#111317",
+                        "inverse-surface": "#e2e2e6",
+                        "primary-fixed-dim": "#3cd7ff",
+                        "on-primary-container": "#00586b",
+                        "on-error": "#690005",
+                        "secondary-fixed": "#60ff99",
+                        "inverse-on-surface": "#2f3034",
+                        "on-tertiary-fixed": "#1c0062",
+                        "outline-variant": "#3c494e",
+                        "secondary-fixed-dim": "#00e479",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-highest": "#333538",
+                        "primary-container": "#00d4ff",
+                        "surface-container-low": "#1a1c1f",
+                        "on-background": "#e2e2e6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-tight": "4px",
+                        "gutter": "16px",
+                        "unit": "4px",
+                        "stack-loose": "24px",
+                        "stack-default": "12px",
+                        "container-margin": "24px",
+                        "panel-padding": "12px"
+                    },
+                    "fontFamily": {
+                        "display-md": ["IBM Plex Mono"],
+                        "body-md": ["IBM Plex Sans"],
+                        "label-caps": ["JetBrains Mono"],
+                        "body-lg": ["IBM Plex Sans"],
+                        "headline-sm": ["IBM Plex Mono"],
+                        "data-mono": ["JetBrains Mono"],
+                        "display-lg": ["IBM Plex Mono"]
+                    },
+                    "fontSize": {
+                        "display-md": ["24px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-caps": ["11px", { "lineHeight": "1.2", "letterSpacing": "0.08em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-sm": ["16px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "data-mono": ["13px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "display-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Terminal Scanlines Overlay */
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: repeating-linear-gradient(
+                to bottom,
+                transparent 0px,
+                transparent 2px,
+                rgba(255,255,255,0.02) 2px,
+                rgba(255,255,255,0.02) 4px
+            );
+            pointer-events: none;
+            z-index: 9999;
+        }
+        
+        /* Custom scrollbar for terminal feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111317; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3c494e; 
+            border-radius: 0px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #859398; 
+        }
+        
+        .pulse-cyan {
+            animation: pulse-border 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-border {
+            0%, 100% { border-color: rgba(168, 232, 255, 1); box-shadow: inset 0 0 8px rgba(168, 232, 255, 0.3); }
+            50% { border-color: rgba(168, 232, 255, 0.3); box-shadow: inset 0 0 0px rgba(168, 232, 255, 0); }
+        }
+    </style>
+<style>
+        @keyframes ping-pong {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(calc(100vw - 100%)); }
+        }
+        .animate-ping-pong {
+            display: inline-block;
+            white-space: nowrap;
+            animation: ping-pong 8s linear infinite alternate;
+            text-shadow: 0 0 8px theme('colors.primary'), 0 0 16px theme('colors.primary');
+        }
+    </style></head>
+<body class="bg-background text-on-surface h-screen w-screen overflow-hidden flex font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar (Shared Component) -->
+<aside class="bg-surface-container dark:bg-surface-container docked left-0 h-full w-[220px] flex flex-col h-full border-r border-outline-variant z-20 flex-shrink-0 transition-transform duration-300 hidden md:flex">
+<!-- Header -->
+
+<!-- Navigation -->
+<nav class="flex-1 flex flex-col gap-1 px-2">
+<!-- Active: Dashboard -->
+<a class="flex items-center gap-stack-default bg-primary-container/10 text-primary border-l-2 border-primary py-panel-padding px-4 scale-[0.99] transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span class="font-label-caps text-label-caps">Dashboard</span>
+</a>
+<a class="flex items-center gap-stack-default text-on-surface-variant py-panel-padding px-4 border-l-2 border-transparent hover:bg-surface-variant hover:text-on-surface transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">add_box</span>
+<span class="font-label-caps text-label-caps">New Scan</span>
+</a>
+<a class="flex items-center gap-stack-default text-on-surface-variant py-panel-padding px-4 border-l-2 border-transparent hover:bg-surface-variant hover:text-on-surface transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">history_edu</span>
+<span class="font-label-caps text-label-caps">Scan History</span>
+</a>
+<a class="flex items-center gap-stack-default text-on-surface-variant py-panel-padding px-4 border-l-2 border-transparent hover:bg-surface-variant hover:text-on-surface transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">analytics</span>
+<span class="font-label-caps text-label-caps">Reports</span>
+</a>
+<a class="flex items-center gap-stack-default text-on-surface-variant py-panel-padding px-4 border-l-2 border-transparent hover:bg-surface-variant hover:text-on-surface transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="font-label-caps text-label-caps">Settings</span>
+</a>
+</nav>
+<!-- Footer -->
+<div class="p-4 border-t border-outline-variant mt-auto">
+<div class="flex items-center gap-stack-default text-outline py-2 px-4">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+<span class="font-data-mono text-data-mono">v2.4.1</span>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col min-w-0 h-full relative z-10">
+    <header class="bg-surface border-b border-outline-variant flex items-center w-full h-16 shrink-0 z-40 relative overflow-hidden">
+      <h1 class="font-display-md text-display-md font-bold tracking-tighter text-primary uppercase animate-ping-pong">AUTOMATED SOFTWARE SECURITY HARDENING SYSTEM</h1>
+    </header>
+    
+<!-- TopAppBar (Shared Component) -->
+
+<!-- Canvas (Dashboard Content) -->
+<div class="flex-1 overflow-y-auto p-container-margin flex flex-col gap-stack-loose">
+<!-- Page Header -->
+<section class="flex flex-col gap-stack-tight">
+<h3 class="font-label-caps text-label-caps text-outline tracking-[0.1em]">SECURITY OVERVIEW</h3>
+<p class="font-headline-sm text-headline-sm text-on-surface">System Status &amp; Recent Activity</p>
+</section>
+<!-- Summary Metric Cards (4-column grid) -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Total Scans -->
+<div class="bg-surface-container-low border border-outline-variant p-panel-padding flex flex-col gap-stack-default relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-5 transition-opacity duration-300"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-caps text-label-caps text-on-surface-variant">TOTAL SCANS</span>
+<span class="material-symbols-outlined text-outline text-[18px]">radar</span>
+</div>
+<div class="font-display-lg text-display-lg text-primary">8,492</div>
+<div class="font-data-mono text-data-mono text-outline text-[11px]">+142 this week</div>
+</div>
+<!-- Issues Found -->
+<div class="bg-surface-container-low border border-outline-variant p-panel-padding flex flex-col gap-stack-default relative overflow-hidden group">
+<div class="absolute inset-0 bg-error opacity-0 group-hover:opacity-5 transition-opacity duration-300"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-caps text-label-caps text-on-surface-variant">ISSUES FOUND</span>
+<span class="material-symbols-outlined text-outline text-[18px]">bug_report</span>
+</div>
+<div class="font-display-lg text-display-lg text-error">314</div>
+<div class="font-data-mono text-data-mono text-outline text-[11px]">Action required on 28</div>
+</div>
+<!-- Patches Applied -->
+<div class="bg-surface-container-low border border-outline-variant p-panel-padding flex flex-col gap-stack-default relative overflow-hidden group">
+<div class="absolute inset-0 bg-secondary-container opacity-0 group-hover:opacity-5 transition-opacity duration-300"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-caps text-label-caps text-on-surface-variant">PATCHES APPLIED</span>
+<span class="material-symbols-outlined text-outline text-[18px]">healing</span>
+</div>
+<div class="font-display-lg text-display-lg text-secondary-container">99.2%</div>
+<div class="font-data-mono text-data-mono text-outline text-[11px]">Automated remediation active</div>
+</div>
+<!-- Critical Alerts -->
+<div class="bg-surface-container-low border border-outline-variant p-panel-padding flex flex-col gap-stack-default relative overflow-hidden group">
+<div class="absolute inset-0 bg-error opacity-0 group-hover:opacity-5 transition-opacity duration-300"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-caps text-label-caps text-on-surface-variant">CRITICAL ALERTS</span>
+<span class="material-symbols-outlined text-error text-[18px] animate-pulse">warning</span>
+</div>
+<div class="font-display-lg text-display-lg text-error">03</div>
+<div class="font-data-mono text-data-mono text-outline text-[11px]">Awaiting manual review</div>
+</div>
+</section>
+<!-- Active Scan Progress Panel -->
+<section class="bg-surface-container border border-outline-variant pulse-cyan flex flex-col relative overflow-hidden">
+<!-- Header of Panel -->
+<div class="px-panel-padding py-2 border-b border-outline-variant flex justify-between items-center bg-surface-container-highest">
+<div class="flex items-center gap-stack-tight">
+<span class="material-symbols-outlined text-primary text-[16px] animate-spin">autorenew</span>
+<span class="font-label-caps text-label-caps text-primary">SCAN IN PROGRESS</span>
+</div>
+<span class="font-data-mono text-data-mono text-outline text-[11px]">Elapsed: 02m 14s</span>
+</div>
+<div class="p-container-margin flex flex-col gap-stack-loose">
+<div class="bg-surface-container-lowest p-2 border border-outline-variant rounded-sm">
+<span class="font-data-mono text-data-mono text-on-surface">Target: /opt/core/src/auth_module.rs</span>
+</div>
+<!-- Pipeline Tracker -->
+<div class="flex items-center justify-between relative mt-4">
+<!-- Connecting Line Background -->
+<div class="absolute left-0 top-1/2 -translate-y-1/2 w-full h-[1px] bg-outline-variant z-0"></div>
+<!-- Active Progress Line -->
+<div class="absolute left-0 top-1/2 -translate-y-1/2 w-[60%] h-[1px] bg-primary z-0 shadow-[0_0_8px_rgba(168,232,255,0.8)]"></div>
+<!-- Nodes -->
+<!-- 1. Source (Completed) -->
+<div class="relative z-10 flex flex-col items-center gap-stack-tight">
+<div class="w-4 h-4 rounded-sm bg-primary border border-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-[12px] font-bold">check</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary absolute -bottom-6 whitespace-nowrap">Source</span>
+</div>
+<!-- 2. Pattern Scan (Completed) -->
+<div class="relative z-10 flex flex-col items-center gap-stack-tight">
+<div class="w-4 h-4 rounded-sm bg-primary border border-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-[12px] font-bold">check</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary absolute -bottom-6 whitespace-nowrap">Pattern</span>
+</div>
+<!-- 3. Dependency Check (Completed) -->
+<div class="relative z-10 flex flex-col items-center gap-stack-tight">
+<div class="w-4 h-4 rounded-sm bg-primary border border-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-[12px] font-bold">check</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary absolute -bottom-6 whitespace-nowrap">Dependencies</span>
+</div>
+<!-- 4. AI Analysis (Active) -->
+<div class="relative z-10 flex flex-col items-center gap-stack-tight">
+<div class="w-4 h-4 rounded-sm bg-surface border border-primary ring-2 ring-primary/50 flex items-center justify-center animate-pulse">
+<div class="w-2 h-2 bg-primary rounded-sm"></div>
+</div>
+<span class="font-label-caps text-label-caps text-primary absolute -bottom-6 whitespace-nowrap">AI Analysis</span>
+</div>
+<!-- 5. Patching (Pending) -->
+<div class="relative z-10 flex flex-col items-center gap-stack-tight">
+<div class="w-4 h-4 rounded-sm bg-surface border border-outline-variant flex items-center justify-center">
+</div>
+<span class="font-label-caps text-label-caps text-outline absolute -bottom-6 whitespace-nowrap">Patching</span>
+</div>
+<!-- 6. Verification (Pending) -->
+<div class="relative z-10 flex flex-col items-center gap-stack-tight">
+<div class="w-4 h-4 rounded-sm bg-surface border border-outline-variant flex items-center justify-center">
+</div>
+<span class="font-label-caps text-label-caps text-outline absolute -bottom-6 whitespace-nowrap">Verification</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Data Area: Table & Chart -->
+<section class="grid grid-cols-1 xl:grid-cols-3 gap-gutter h-full pb-8">
+<!-- Recent Scans Table (Spans 2 cols) -->
+<div class="xl:col-span-2 border border-outline-variant bg-surface flex flex-col">
+<div class="px-panel-padding py-2 border-b border-outline-variant bg-surface-container-highest">
+<span class="font-label-caps text-label-caps text-on-surface">RECENT SCANS</span>
+</div>
+<div class="overflow-x-auto flex-1">
+<table class="w-full text-left border-collapse min-w-[600px]">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant">
+<th class="py-2 px-4 font-label-caps text-label-caps text-on-surface-variant font-normal">TIMESTAMP</th>
+<th class="py-2 px-4 font-label-caps text-label-caps text-on-surface-variant font-normal">TARGET PATH</th>
+<th class="py-2 px-4 font-label-caps text-label-caps text-on-surface-variant font-normal">STATUS</th>
+<th class="py-2 px-4 font-label-caps text-label-caps text-on-surface-variant font-normal text-right">ISSUES</th>
+</tr>
+</thead>
+<tbody class="font-data-mono text-data-mono">
+<tr class="border-b border-outline-variant/50 hover:bg-surface-variant/30 transition-colors">
+<td class="py-3 px-4 text-outline">10:42:01 UTC</td>
+<td class="py-3 px-4 text-on-surface">/api/v1/endpoints/user.py</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-error/10 border border-error/20 text-error">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> FAILED
+                                        </span>
+</td>
+<td class="py-3 px-4 text-right text-error font-bold">12</td>
+</tr>
+<tr class="border-b border-outline-variant/50 bg-surface-container-lowest/50 hover:bg-surface-variant/30 transition-colors">
+<td class="py-3 px-4 text-outline">10:15:33 UTC</td>
+<td class="py-3 px-4 text-on-surface">/frontend/src/components/Form.tsx</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-secondary-container/10 border border-secondary-container/20 text-secondary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span> SECURE
+                                        </span>
+</td>
+<td class="py-3 px-4 text-right text-outline">0</td>
+</tr>
+<tr class="border-b border-outline-variant/50 hover:bg-surface-variant/30 transition-colors">
+<td class="py-3 px-4 text-outline">09:58:12 UTC</td>
+<td class="py-3 px-4 text-on-surface">/config/database.yml</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-tertiary-container/10 border border-tertiary-container/20 text-tertiary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span> WARNING
+                                        </span>
+</td>
+<td class="py-3 px-4 text-right text-tertiary-container">2</td>
+</tr>
+<tr class="hover:bg-surface-variant/30 transition-colors">
+<td class="py-3 px-4 text-outline">09:30:00 UTC</td>
+<td class="py-3 px-4 text-on-surface">/core/lib/crypto_utils.c</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-secondary-container/10 border border-secondary-container/20 text-secondary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span> SECURE
+                                        </span>
+</td>
+<td class="py-3 px-4 text-right text-outline">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Vulnerability Breakdown Chart -->
+<div class="border border-outline-variant bg-surface flex flex-col">
+<div class="px-panel-padding py-2 border-b border-outline-variant bg-surface-container-highest">
+<span class="font-label-caps text-label-caps text-on-surface">VULNERABILITY BREAKDOWN</span>
+</div>
+<div class="p-container-margin flex-1 flex flex-col gap-stack-loose justify-center">
+<!-- Visual Distribution Bars (Alternative to Donut for pure CSS precision) -->
+<div class="flex flex-col gap-4">
+<!-- Injection -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center font-data-mono text-data-mono text-[11px]">
+<span class="text-on-surface flex items-center gap-2"><div class="w-2 h-2 bg-error"></div> Injection (SQL/XSS)</span>
+<span class="text-error">42%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high overflow-hidden">
+<div class="h-full bg-error" style="width: 42%;"></div>
+</div>
+</div>
+<!-- Auth -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center font-data-mono text-data-mono text-[11px]">
+<span class="text-on-surface flex items-center gap-2"><div class="w-2 h-2 bg-[#ffb4ab]"></div> Authentication</span>
+<span class="text-[#ffb4ab]">28%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high overflow-hidden">
+<!-- Using inline style for width only, relying on tailwind colors elsewhere -->
+<div class="h-full bg-[#ffb4ab]" style="width: 28%;"></div>
+</div>
+</div>
+<!-- Dependency -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center font-data-mono text-data-mono text-[11px]">
+<span class="text-on-surface flex items-center gap-2"><div class="w-2 h-2 bg-tertiary-container"></div> Dependency Chain</span>
+<span class="text-tertiary-container">18%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high overflow-hidden">
+<div class="h-full bg-tertiary-container" style="width: 18%;"></div>
+</div>
+</div>
+<!-- Config -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center font-data-mono text-data-mono text-[11px]">
+<span class="text-on-surface flex items-center gap-2"><div class="w-2 h-2 bg-primary"></div> Misconfiguration</span>
+<span class="text-primary">12%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary" style="width: 12%;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+
+
+
+
+</body></html>

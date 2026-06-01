@@ -1,0 +1,29 @@
+{
+  "targetPath": "C:\\Users\\CHITUKU\\Documents\\CODE\\Damn_Vulnerable_C_Program\\linux",
+  "semgrep": {
+    "command": "semgrep",
+    "exitCode": 0,
+    "issues": [],
+    "stderr": "               \n               \n┌─────────────┐\n│ Scan Status │\n└─────────────┘\n  Scanning 16 files tracked by git with 1059 Code rules:\n                                                                                                                        \n  Language      Rules   Files          Origin      Rules                                                                \n ─────────────────────────────        ───────────────────                                                               \n  <multilang>      47      16          Community    1059                                                                \n  c                 5       6                                                                                           \n                                                                                                                        \n                \n                \n┌──────────────┐\n│ Scan Summary │\n└──────────────┘\n✅ Scan completed successfully.\n • Findings: 0 (0 blocking)\n • Rules run: 52\n • Targets scanned: 16\n • Parsed lines: ~100.0%\n • No ignore information available\nRan 52 rules on 16 files: 0 findings.\n(need more rules? `semgrep login` for additional free Semgrep Registry rules)\n\n\nA new version of Semgrep is available. See https://semgrep.dev/docs/upgrading\nIf Semgrep missed a finding, please send us feedback to let us know!\nSee https://semgrep.dev/docs/reporting-false-negatives/\n"
+  },
+  "dependencyCheck": {
+    "command": "dependency-check.bat",
+    "exitCode": 0,
+    "issues": [],
+    "stderr": "[INFO] \n\nDependency-Check is an open source tool performing a best effort analysis of 3rd party dependencies; false positives and false negatives may exist in the analysis performed by the tool. Use of the tool and the reporting provided constitutes acceptance for use in an AS IS condition, and there are NO warranties, implied or otherwise, with regard to the analysis or its use. Any use of the tool and the reporting provided is at the user's risk. In no event shall the copyright holder or OWASP be held liable for any damages whatsoever arising out of or in connection with the use of this tool, the analysis performed, or the resulting report.\n\n\n   About ODC: https://dependency-check.github.io/DependencyCheck/general/internals.html\n   False Positives: https://dependency-check.github.io/DependencyCheck/general/suppression.html\n\n\r\n[INFO] Analysis Started\r\n[INFO] Finished File Name Analyzer (0 seconds)\r\n[INFO] Finished Dependency Merging Analyzer (0 seconds)\r\n[INFO] Finished Hint Analyzer (0 seconds)\r\n[INFO] Created CPE Index (4 seconds)\r\n[INFO] Finished CPE Analyzer (5 seconds)\r\n[INFO] Finished False Positive Analyzer (0 seconds)\r\n[INFO] Finished NVD CVE Analyzer (0 seconds)\r\n[WARN] Sonatype OSS Index Analyzer disabled due to missing credentials. Authentication with token is now required, and OSS Index is migrating to Sonatype Guide. See https://dependency-check.github.io/DependencyCheck/analyzers/oss-index-analyzer.html for more information on authentication with Sonatype Guide OSS Index.\r\n[INFO] Finished Vulnerability Suppression Analyzer (0 seconds)\r\n[INFO] Finished Known Exploited Vulnerability Analyzer (0 seconds)\r\n[INFO] Finished Dependency Bundling Analyzer (0 seconds)\r\n[INFO] Finished Unused Suppression Rule Analyzer (0 seconds)\r\n[INFO] Analysis Complete (5 seconds)\r\n[INFO] Writing JSON report to: C:\\Users\\CHITUKU\\AppData\\Local\\Temp\\dependency-check-AdigJz\\dependency-check-report.json\r\n\n\n--REPORT DIR LISTING--\n[FILE] dependency-check-report.json"
+  },
+  "summary": {
+    "totalIssues": 0,
+    "bySeverity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "info": 0
+    },
+    "bySource": {
+      "semgrep": 0,
+      "dependency-check": 0
+    }
+  }
+}

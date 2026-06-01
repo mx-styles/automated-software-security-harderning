@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a0e1a"/><stop offset="100%" stop-color="#141a2e"/></linearGradient>
+<linearGradient id="p" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a2d4a"/><stop offset="100%" stop-color="#2a4d6a"/></linearGradient>
+<linearGradient id="a" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2d1a4a"/><stop offset="100%" stop-color="#4a2d6a"/></linearGradient>
+<linearGradient id="l" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a3a2a"/><stop offset="100%" stop-color="#2a5a3a"/></linearGradient>
+<rect width="1000" height="650" fill="url(#bg)"/>
+<text x="500" y="28" font-size="17" fill="#00d4ff" text-anchor="middle" font-family="monospace" font-weight="bold">LAYERED ARCHITECTURE DIAGRAM</text>
+<text x="500" y="48" font-size="11" fill="#a0b0c0" text-anchor="middle" font-family="monospace" font-weight="normal">Three-layer architecture with external integrations and data flow</text>
+<rect x="30" y="80" width="940" height="145" rx="6" ry="6" fill="url(#p)" stroke="#00d4ff" stroke-width="2" opacity="1.0"/>
+<text x="50" y="102" font-size="12" fill="#00d4ff" text-anchor="start" font-family="monospace" font-weight="bold">PRESENTATION LAYER (Client-Side — React/TypeScript)</text>
+<rect x="50" y="120" width="105" height="42" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="1.2" opacity="1.0"/>
+<text x="102" y="135" font-size="9" fill="#c0d8ee" text-anchor="middle" font-family="monospace" font-weight="bold">Dashboard</text>
+<text x="102" y="148" font-size="7.5" fill="#8098b0" text-anchor="middle" font-family="monospace" font-weight="normal">Metrics &amp; Overview</text>
+<rect x="170" y="120" width="105" height="42" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="1.2" opacity="1.0"/>
+<text x="222" y="135" font-size="9" fill="#c0d8ee" text-anchor="middle" font-family="monospace" font-weight="bold">New Scan</text>
+<text x="222" y="148" font-size="7.5" fill="#8098b0" text-anchor="middle" font-family="monospace" font-weight="normal">Config &amp; Launch</text>
+<rect x="290" y="120" width="105" height="42" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="1.2" opacity="1.0"/>
+<text x="342" y="135" font-size="9" fill="#c0d8ee" text-anchor="middle" font-family="monospace" font-weight="bold">Pipeline</text>
+<text x="342" y="148" font-size="7.5" fill="#8098b0" text-anchor="middle" font-family="monospace" font-weight="normal">Progress &amp; Logs</text>
+<rect x="410" y="120" width="105" height="42" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="1.2" opacity="1.0"/>
+<text x="462" y="135" font-size="9" fill="#c0d8ee" text-anchor="middle" font-family="monospace" font-weight="bold">Scan Results</text>
+<text x="462" y="148" font-size="7.5" fill="#8098b0" text-anchor="middle" font-family="monospace" font-weight="normal">Findings List</text>
+<rect x="530" y="120" width="105" height="42" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="1.2" opacity="1.0"/>
+<text x="582" y="135" font-size="9" fill="#c0d8ee" text-anchor="middle" font-family="monospace" font-weight="bold">Patch Review</text>
+<text x="582" y="148" font-size="7.5" fill="#8098b0" text-anchor="middle" font-family="monospace" font-weight="normal">Approve/Apply</text>
+<rect x="650" y="120" width="105" height="42" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="1.2" opacity="1.0"/>
+<text x="702" y="135" font-size="9" fill="#c0d8ee" text-anchor="middle" font-family="monospace" font-weight="bold">Verification</text>
+<text x="702" y="148" font-size="7.5" fill="#8098b0" text-anchor="middle" font-family="monospace" font-weight="normal">Before/After</text>
+<rect x="770" y="120" width="105" height="42" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="1.2" opacity="1.0"/>
+<text x="822" y="135" font-size="9" fill="#c0d8ee" text-anchor="middle" font-family="monospace" font-weight="bold">Settings</text>
+<text x="822" y="148" font-size="7.5" fill="#8098b0" text-anchor="middle" font-family="monospace" font-weight="normal">AI Config</text>
+<rect x="50" y="170" width="105" height="42" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="1.2" opacity="1.0"/>
+<text x="102" y="185" font-size="9" fill="#c0d8ee" text-anchor="middle" font-family="monospace" font-weight="bold">Sidebar Nav</text>
+<text x="102" y="198" font-size="7.5" fill="#8098b0" text-anchor="middle" font-family="monospace" font-weight="normal">6-page routing</text>
+<rect x="170" y="170" width="105" height="42" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="1.2" opacity="1.0"/>
+<text x="222" y="185" font-size="9" fill="#c0d8ee" text-anchor="middle" font-family="monospace" font-weight="bold">Components</text>
+<text x="222" y="198" font-size="7.5" fill="#8098b0" text-anchor="middle" font-family="monospace" font-weight="normal">React 19 / TS</text>
+<rect x="290" y="170" width="105" height="42" rx="4" ry="4" fill="#0d1b2a" stroke="#00d4ff" stroke-width="1.2" opacity="1.0"/>
+<text x="342" y="185" font-size="9" fill="#c0d8ee" text-anchor="middle" font-family="monospace" font-weight="bold">Tailwind v4</text>
+<text x="342" y="198" font-size="7.5" fill="#8098b0" text-anchor="middle" font-family="monospace" font-weight="normal">Dark theme</text>
+<rect x="30" y="243" width="940" height="110" rx="6" ry="6" fill="url(#a)" stroke="#a78bfa" stroke-width="2" opacity="1.0"/>
+<text x="50" y="265" font-size="12" fill="#a78bfa" text-anchor="start" font-family="monospace" font-weight="bold">API LAYER (Server-Side — Next.js 16 API Routes)</text>
+<rect x="50" y="285" width="135" height="38" rx="4" ry="4" fill="#0d1b2a" stroke="#a78bfa" stroke-width="1.2" opacity="1.0"/>
+<text x="117" y="299" font-size="8" fill="#c0b0e0" text-anchor="middle" font-family="monospace" font-weight="bold">POST /api/scan</text>
+<text x="117" y="311" font-size="8" fill="#9080b0" text-anchor="middle" font-family="monospace" font-weight="normal">Execute scan job</text>
+<rect x="200" y="285" width="135" height="38" rx="4" ry="4" fill="#0d1b2a" stroke="#a78bfa" stroke-width="1.2" opacity="1.0"/>
+<text x="267" y="299" font-size="8" fill="#c0b0e0" text-anchor="middle" font-family="monospace" font-weight="bold">POST /api/scan/live</text>
+<text x="267" y="311" font-size="8" fill="#9080b0" text-anchor="middle" font-family="monospace" font-weight="normal">Streaming NDJSON</text>
+<rect x="350" y="285" width="135" height="38" rx="4" ry="4" fill="#0d1b2a" stroke="#a78bfa" stroke-width="1.2" opacity="1.0"/>
+<text x="417" y="299" font-size="8" fill="#c0b0e0" text-anchor="middle" font-family="monospace" font-weight="bold">POST /api/patch/generate</text>
+<text x="417" y="311" font-size="8" fill="#9080b0" text-anchor="middle" font-family="monospace" font-weight="normal">AI patch gen + validate</text>
+<rect x="500" y="285" width="135" height="38" rx="4" ry="4" fill="#0d1b2a" stroke="#a78bfa" stroke-width="1.2" opacity="1.0"/>
+<text x="567" y="299" font-size="8" fill="#c0b0e0" text-anchor="middle" font-family="monospace" font-weight="bold">POST /api/patch/apply</text>
+<text x="567" y="311" font-size="8" fill="#9080b0" text-anchor="middle" font-family="monospace" font-weight="normal">Apply + backup/rollback</text>
+<rect x="650" y="285" width="135" height="38" rx="4" ry="4" fill="#0d1b2a" stroke="#a78bfa" stroke-width="1.2" opacity="1.0"/>
+<text x="717" y="299" font-size="8" fill="#c0b0e0" text-anchor="middle" font-family="monospace" font-weight="bold">GET api/file-browser</text>
+<text x="717" y="311" font-size="8" fill="#9080b0" text-anchor="middle" font-family="monospace" font-weight="normal">Dir navigation</text>
+<rect x="800" y="285" width="135" height="38" rx="4" ry="4" fill="#0d1b2a" stroke="#a78bfa" stroke-width="1.2" opacity="1.0"/>
+<text x="867" y="299" font-size="8" fill="#c0b0e0" text-anchor="middle" font-family="monospace" font-weight="bold">GET api/file/content</text>
+<text x="867" y="311" font-size="8" fill="#9080b0" text-anchor="middle" font-family="monospace" font-weight="normal">Read file contents</text>
+<rect x="30" y="371" width="940" height="100" rx="6" ry="6" fill="url(#l)" stroke="#00ff88" stroke-width="2" opacity="1.0"/>
+<text x="50" y="393" font-size="12" fill="#00ff88" text-anchor="start" font-family="monospace" font-weight="bold">BUSINESS LOGIC LAYER (Library Modules)</text>
+<rect x="50" y="416" width="160" height="50" rx="4" ry="4" fill="#0d1b2a" stroke="#00ff88" stroke-width="1.2" opacity="1.0"/>
+<text x="130" y="431" font-size="10" fill="#b0eec0" text-anchor="middle" font-family="monospace" font-weight="bold">lib/scan.ts</text>
+<text x="130" y="446" font-size="8" fill="#80b090" text-anchor="middle" font-family="monospace" font-weight="normal">Scan orchestration</text>
+<text x="130" y="458" font-size="8" fill="#80b090" text-anchor="middle" font-family="monospace" font-weight="normal">Semgrep + Dep-Check</text>
+<rect x="230" y="416" width="160" height="50" rx="4" ry="4" fill="#0d1b2a" stroke="#00ff88" stroke-width="1.2" opacity="1.0"/>
+<text x="310" y="431" font-size="10" fill="#b0eec0" text-anchor="middle" font-family="monospace" font-weight="bold">lib/patch.ts</text>
+<text x="310" y="446" font-size="8" fill="#80b090" text-anchor="middle" font-family="monospace" font-weight="normal">Patch lifecycle</text>
+<text x="310" y="458" font-size="8" fill="#80b090" text-anchor="middle" font-family="monospace" font-weight="normal">Gen → validate → apply</text>
+<rect x="410" y="416" width="160" height="50" rx="4" ry="4" fill="#0d1b2a" stroke="#00ff88" stroke-width="1.2" opacity="1.0"/>
+<text x="490" y="431" font-size="10" fill="#b0eec0" text-anchor="middle" font-family="monospace" font-weight="bold">lib/ai.ts</text>
+<text x="490" y="446" font-size="8" fill="#80b090" text-anchor="middle" font-family="monospace" font-weight="normal">AI provider</text>
+<text x="490" y="458" font-size="8" fill="#80b090" text-anchor="middle" font-family="monospace" font-weight="normal">OpenAI + Anthropic</text>
+<rect x="590" y="416" width="160" height="50" rx="4" ry="4" fill="#0d1b2a" stroke="#00ff88" stroke-width="1.2" opacity="1.0"/>
+<text x="670" y="431" font-size="10" fill="#b0eec0" text-anchor="middle" font-family="monospace" font-weight="bold">lib/file-browser.ts</text>
+<text x="670" y="446" font-size="8" fill="#80b090" text-anchor="middle" font-family="monospace" font-weight="normal">Filesystem</text>
+<text x="670" y="458" font-size="8" fill="#80b090" text-anchor="middle" font-family="monospace" font-weight="normal">navigation + filtering</text>
+<rect x="50" y="496" width="280" height="55" rx="6" ry="6" fill="#1a1a2e" stroke="#ff6b6b" stroke-width="1.5" opacity="0.8"/>
+<text x="190" y="516" font-size="10" fill="#ff6b6b" text-anchor="middle" font-family="monospace" font-weight="bold">EXTERNAL INTEGRATIONS</text>
+<text x="190" y="534" font-size="8.5" fill="#d0d0d0" text-anchor="middle" font-family="monospace" font-weight="normal">Semgrep CLI  |  OWASP Dep-Check</text>
+<text x="190" y="549" font-size="8.5" fill="#d0d0d0" text-anchor="middle" font-family="monospace" font-weight="normal">OpenAI API  |  Anthropic API</text>
+<line x1="500" y1="225" x2="500" y2="243" stroke="#607080" stroke-width="1.5"/>
+<polygon points="500,243 496.10581657691347,233.78939005997114 503.89418342308653,233.78939005997114" fill="#607080" stroke="none"/>
+<line x1="500" y1="353" x2="500" y2="371" stroke="#607080" stroke-width="1.5"/>
+<polygon points="500,371 496.10581657691347,361.78939005997114 503.89418342308653,361.78939005997114" fill="#607080" stroke="none"/>
+</defs>
+</svg>

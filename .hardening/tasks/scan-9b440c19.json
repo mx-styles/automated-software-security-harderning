@@ -1,0 +1,44 @@
+{
+  "taskId": "scan-9b440c19",
+  "taskType": "scan",
+  "status": "cancelled",
+  "createdAt": "2026-05-27T23:53:10.589Z",
+  "updatedAt": "2026-05-28T00:26:32.478Z",
+  "completedAt": "2026-05-28T00:26:32.470Z",
+  "error": null,
+  "projectPath": null,
+  "scanResultPath": "C:\\Users\\CHITUKU\\Documents\\CODE\\automated-software-security-hardening\\.hardening\\tasks\\results\\scan-9b440c19-scan-result.json",
+  "patchQueueId": null,
+  "events": [
+    {
+      "type": "created",
+      "timestamp": "2026-05-27T23:53:10.589Z",
+      "data": {
+        "path": "C:/Users/CHITUKU/Documents/CODE/juice-shop",
+        "codeChecks": "true",
+        "dependencyChecks": "true"
+      }
+    },
+    {
+      "type": "started",
+      "timestamp": "2026-05-27T23:53:10.692Z"
+    },
+    {
+      "type": "completed",
+      "timestamp": "2026-05-28T00:00:20.593Z"
+    },
+    {
+      "type": "started",
+      "timestamp": "2026-05-28T00:00:21.089Z"
+    },
+    {
+      "type": "cancelled",
+      "timestamp": "2026-05-28T00:26:32.478Z"
+    }
+  ],
+  "metadata": {
+    "path": "C:/Users/CHITUKU/Documents/CODE/juice-shop",
+    "codeChecks": "true",
+    "dependencyChecks": "true"
+  }
+}

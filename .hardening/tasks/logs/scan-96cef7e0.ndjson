@@ -1,0 +1,12 @@
+{"time":"00:27:22","text":"Running Code Pattern Scan...","type":"section"}
+{"time":"00:28:44","text":"┌─────────────┐","type":"normal"}
+{"time":"00:28:44","text":"└─────────────┘","type":"normal"}
+{"time":"00:28:44","text":"  Language      Rules   Files          Origin      Rules                                                                ","type":"normal"}
+{"time":"00:28:44","text":"│ Scan Status │","type":"normal"}
+{"time":"00:28:44","text":" ─────────────────────────────        ───────────────────                                                               ","type":"normal"}
+{"time":"00:28:44","text":"  Scanning 151 files tracked by git with 1059 Code rules:","type":"normal"}
+{"time":"00:28:44","text":"  <multilang>      60     151          Community    1059                                                                ","type":"normal"}
+{"time":"00:28:44","text":"  html              1       8                                                                                           ","type":"normal"}
+{"time":"00:28:44","text":"  js              153       2                                                                                           ","type":"normal"}
+{"time":"00:28:44","text":"  json              4      54                                                                                           ","type":"normal"}
+{"time":"00:28:44","text":"  ts              163      47                                                                                           ","type":"normal"}
